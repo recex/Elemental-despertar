@@ -66,7 +66,7 @@ public final class Shots {
         double best = Double.MAX_VALUE;
         AABB box = new AABB(pos, end).inflate(0.7);
         for (LivingEntity t : level.getEntitiesOfClass(LivingEntity.class, box,
-                x -> x != p && x.isAlive() && !x.isSpectator())) {
+                x -> AbilityUtil.canTarget(p, x))) {
             double d = t.position().add(0, t.getBbHeight() / 2, 0).distanceToSqr(pos);
             if (d < best) {
                 best = d;
@@ -130,7 +130,7 @@ public final class Shots {
         List<LivingEntity> hits = new ArrayList<>();
         AABB box = new AABB(start, end).inflate(width + 1.0);
         for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, box,
-                x -> x != p && x.isAlive() && !x.isSpectator())) {
+                x -> AbilityUtil.canTarget(p, x))) {
             Vec3 c = e.position().add(0, e.getBbHeight() / 2, 0).subtract(start);
             double proj = Mth.clamp(c.dot(dir), 0.0, len);
             if (c.distanceTo(dir.scale(proj)) <= width + e.getBbWidth() / 2) {

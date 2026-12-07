@@ -32,6 +32,23 @@ public final class AbilityUtil {
 
     private AbilityUtil() {}
 
+    /**
+     * Regra unica de quem pode ser atingido por uma habilidade. Fica fora do Minecraft de proposito
+     * (so recebe booleanos) para ser testada sem o jogo.
+     * Jogadores so sao alvo se o PvP estiver ligado na config (padrao: desligado).
+     */
+    public static boolean podeAtingir(boolean viva, boolean espectador, boolean alvoEhJogador, boolean pvpLigado) {
+        if (!viva || espectador) return false;
+        return !alvoEhJogador || pvpLigado;
+    }
+
+    /** Pode a habilidade de 'caster' atingir 'e'? Nunca o proprio conjurador. */
+    public static boolean canTarget(ServerPlayer caster, LivingEntity e) {
+        if (e == caster) return false;
+        return podeAtingir(e.isAlive(), e.isSpectator(),
+                e instanceof net.minecraft.world.entity.player.Player, com.elementalawakening.ModConfig.allowPvp());
+    }
+
     // ------------------------------------------------------------ mira / alvos
     /** Ponto para onde o jogador esta olhando (o "cursor"), ate 'range' blocos. */
     public static Vec3 cursor(ServerPlayer player, double range) {
@@ -55,7 +72,7 @@ public final class AbilityUtil {
         AABB box = new AABB(c.x - rad, c.y - 1.0, c.z - rad, c.x + rad, c.y + height, c.z + rad);
         double r2 = rad * rad;
         return player.serverLevel().getEntitiesOfClass(LivingEntity.class, box, e -> {
-            if (e == player || !e.isAlive() || e.isSpectator()) return false;
+            if (!canTarget(player, e)) return false;
             double dx = e.getX() - c.x;
             double dz = e.getZ() - c.z;
             return dx * dx + dz * dz <= r2;
@@ -67,7 +84,7 @@ public final class AbilityUtil {
         Vec3 eye = p.getEyePosition();
         Vec3 dir = p.getLookAngle();
         return p.serverLevel().getEntitiesOfClass(LivingEntity.class, p.getBoundingBox().inflate(range), t -> {
-            if (t == p || !t.isAlive() || t.isSpectator()) return false;
+            if (!canTarget(p, t)) return false;
             Vec3 v = t.position().add(0, t.getBbHeight() / 2, 0).subtract(eye);
             double len = v.length();
             if (len > range || len < 1.0E-3) return false;
@@ -82,7 +99,7 @@ public final class AbilityUtil {
         LivingEntity best = null;
         double bestD = range;
         for (LivingEntity e : p.serverLevel().getEntitiesOfClass(LivingEntity.class,
-                p.getBoundingBox().inflate(range), t -> t != p && t.isAlive() && !t.isSpectator())) {
+                p.getBoundingBox().inflate(range), t -> canTarget(p, t))) {
             Vec3 c = e.position().add(0, e.getBbHeight() / 2, 0).subtract(start);
             double proj = c.dot(dir);
             if (proj < 0 || proj > bestD) continue;
