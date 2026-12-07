@@ -1,0 +1,535 @@
+{
+ "total_golpes": 73,
+ "golpes_cuja_formula_existe_em_2+_elementos": 63,
+ "percentual_repetido": 86.3,
+ "golpes_com_forma3D": 3,
+ "golpes_sem_circulo": 5,
+ "formulas_distintas": 17,
+ "ranking_formulas": [
+  {
+   "formula": "circulo+agendado",
+   "golpes": 17,
+   "elementos": 10
+  },
+  {
+   "formula": "circulo",
+   "golpes": 15,
+   "elementos": 9
+  },
+  {
+   "formula": "circulo+explosao+agendado",
+   "golpes": 14,
+   "elementos": 9
+  },
+  {
+   "formula": "circulo+explosao",
+   "golpes": 9,
+   "elementos": 5
+  },
+  {
+   "formula": "circulo+explosao+projetil",
+   "golpes": 4,
+   "elementos": 3
+  },
+  {
+   "formula": "circulo+explosao+projetil+agendado",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "so_buff_ou_efeito",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "circulo+explosao+forma3D+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+projetil",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+raio",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+projetil+raio+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "raio",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+raio+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+projetil+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+projetil+forma3D+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  }
+ ],
+ "golpes": [
+  {
+   "elemento": "Blood",
+   "golpe": "transfusion",
+   "formula": "circulo",
+   "linhas": 11
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "plague",
+   "formula": "circulo+agendado",
+   "linhas": 13
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "barrier",
+   "formula": "circulo+agendado",
+   "linhas": 8
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "manipulation",
+   "formula": "circulo",
+   "linhas": 10
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "sentinels",
+   "formula": "circulo+agendado",
+   "linhas": 15
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "solfire",
+   "formula": "circulo+agendado",
+   "linhas": 8
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "planetThrow",
+   "formula": "circulo+explosao+projetil+agendado",
+   "linhas": 27
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "lariat",
+   "formula": "circulo+agendado",
+   "linhas": 18
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "supernova",
+   "formula": "circulo+explosao",
+   "linhas": 9
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "harbinger",
+   "formula": "circulo+agendado",
+   "linhas": 13
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "meteor",
+   "formula": "circulo+explosao+forma3D+agendado",
+   "linhas": 29
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "expulsion",
+   "formula": "circulo+projetil",
+   "linhas": 8
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "chains",
+   "formula": "circulo",
+   "linhas": 10
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "cull",
+   "formula": "circulo",
+   "linhas": 7
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "soulHarvest",
+   "formula": "circulo",
+   "linhas": 11
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "imbue",
+   "formula": "circulo",
+   "linhas": 9
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "grounded",
+   "formula": "so_buff_ou_efeito",
+   "linhas": 3
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "tremor",
+   "formula": "circulo+explosao",
+   "linhas": 7
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "earthWall",
+   "formula": "circulo",
+   "linhas": 15
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "stoneskin",
+   "formula": "circulo+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "fissure",
+   "formula": "circulo+explosao",
+   "linhas": 7
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "lightfall",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "consecrate",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 9
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "lightblast",
+   "formula": "circulo+explosao+raio",
+   "linhas": 7
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "eclipse",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 12
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "ritual",
+   "formula": "circulo",
+   "linhas": 10
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "fireball",
+   "formula": "circulo+explosao+projetil+raio+agendado",
+   "linhas": 33
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "eruption",
+   "formula": "circulo+agendado",
+   "linhas": 18
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "firePulse",
+   "formula": "circulo+agendado",
+   "linhas": 22
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "ittoKaso",
+   "formula": "circulo+agendado",
+   "linhas": 24
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "crush",
+   "formula": "circulo+agendado",
+   "linhas": 13
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "push",
+   "formula": "circulo+explosao+projetil",
+   "linhas": 9
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "skyhammer",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 26
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "rise",
+   "formula": "circulo+explosao",
+   "linhas": 8
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "fall",
+   "formula": "explosao",
+   "linhas": 17
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "pressure",
+   "formula": "circulo",
+   "linhas": 18
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "flux",
+   "formula": "circulo+explosao",
+   "linhas": 8
+  },
+  {
+   "elemento": "Light",
+   "golpe": "lightbeam",
+   "formula": "raio",
+   "linhas": 5
+  },
+  {
+   "elemento": "Light",
+   "golpe": "beacon",
+   "formula": "circulo",
+   "linhas": 11
+  },
+  {
+   "elemento": "Light",
+   "golpe": "wrath",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 9
+  },
+  {
+   "elemento": "Light",
+   "golpe": "radiance",
+   "formula": "circulo+agendado",
+   "linhas": 12
+  },
+  {
+   "elemento": "Light",
+   "golpe": "blink",
+   "formula": "circulo",
+   "linhas": 5
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "thunderbolt",
+   "formula": "circulo+explosao+raio+agendado",
+   "linhas": 16
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "discharge",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "stormcloud",
+   "formula": "circulo+agendado",
+   "linhas": 15
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "cloak",
+   "formula": "circulo+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "metalBlast",
+   "formula": "circulo+explosao+projetil+agendado",
+   "linhas": 14
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "magnetism",
+   "formula": "circulo+explosao",
+   "linhas": 7
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "spikeUpheaval",
+   "formula": "circulo+explosao",
+   "linhas": 7
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "bombardment",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "metalRod",
+   "formula": "circulo",
+   "linhas": 9
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "distortion",
+   "formula": "circulo+explosao+projetil",
+   "linhas": 10
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "fracture",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "sphereCollapse",
+   "formula": "circulo+projetil+agendado",
+   "linhas": 15
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "dissonance",
+   "formula": "circulo+explosao",
+   "linhas": 7
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "traveler",
+   "formula": "circulo+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "blackSun",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 19
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "collapse",
+   "formula": "circulo+explosao",
+   "linhas": 8
+  },
+  {
+   "elemento": "Time",
+   "golpe": "divergence",
+   "formula": "circulo",
+   "linhas": 6
+  },
+  {
+   "elemento": "Time",
+   "golpe": "revert",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 19
+  },
+  {
+   "elemento": "Time",
+   "golpe": "temporalShift",
+   "formula": "circulo",
+   "linhas": 4
+  },
+  {
+   "elemento": "Time",
+   "golpe": "timeBomb",
+   "formula": "circulo+explosao+projetil+forma3D+agendado",
+   "linhas": 34
+  },
+  {
+   "elemento": "Time",
+   "golpe": "interdiction",
+   "formula": "explosao+forma3D+fx_pronto+agendado",
+   "linhas": 41
+  },
+  {
+   "elemento": "Time",
+   "golpe": "fastForward",
+   "formula": "circulo+agendado",
+   "linhas": 8
+  },
+  {
+   "elemento": "Time",
+   "golpe": "destruction",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 19
+  },
+  {
+   "elemento": "Water",
+   "golpe": "waterBlast",
+   "formula": "circulo+explosao+projetil",
+   "linhas": 11
+  },
+  {
+   "elemento": "Water",
+   "golpe": "waterBomb",
+   "formula": "circulo+explosao+projetil",
+   "linhas": 9
+  },
+  {
+   "elemento": "Water",
+   "golpe": "geyser",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 9
+  },
+  {
+   "elemento": "Water",
+   "golpe": "evaporation",
+   "formula": "circulo+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "gale",
+   "formula": "so_buff_ou_efeito",
+   "linhas": 12
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "risingWind",
+   "formula": "circulo",
+   "linhas": 7
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "microburst",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "pressureBomb",
+   "formula": "circulo+explosao+agendado",
+   "linhas": 18
+  }
+ ]
+}
