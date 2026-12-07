@@ -19,6 +19,7 @@ import net.minecraftforge.registries.RegistryObject;
 @Mod(ElementalMod.MODID)
 public class ElementalMod {
     public static final String MODID = "elementalawakening";
+    public static final org.slf4j.Logger LOGGER = com.mojang.logging.LogUtils.getLogger();
 
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
 
