@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -58,7 +59,8 @@ public final class WaterAbilities {
     private static boolean geyser(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 3.0F, 40);
+        // GEYSER: JATO de agua sob pressao irrompendo do chao (pilar largo que sobe e espalha), sem circulo
+        Scheduler.run(5, () -> Shapes.pillar(level, AbilityUtil.ground(level, c), E.color, 1.3F, 12.0F, 16));
         Scheduler.repeat(5, 4, i -> {
             AbilityUtil.sound(level, c, SoundEvents.GENERIC_SPLASH, 1.0F, 0.8F);
             AbilityUtil.column(level, ParticleTypes.SPLASH, c, 7, 12, 0.6);
@@ -70,7 +72,9 @@ public final class WaterAbilities {
     private static boolean evaporation(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 4.5F, 110);
+        // EVAPORATION: nuvem de vapor que fica no chao (zona de dano continuo); circulo menor so como borda
+        AbilityUtil.circle(level, c, E, 2.2F, 110);
+        Shapes.pool(level, AbilityUtil.ground(level, c), 0xDDEEFF, 4.2F, 110);
         Scheduler.repeat(10, 10, i -> {
             AbilityUtil.fx(level, ParticleTypes.CLOUD, c.add(0, 1, 0), 40, 2.0, 0.02);
             for (LivingEntity e : AbilityUtil.around(p, c, 4, 3)) {

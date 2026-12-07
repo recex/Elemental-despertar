@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -44,7 +45,8 @@ public final class GravityAbilities {
     private static boolean crush(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 4.0F, 50);
+        // CRUSH: BURACO NEGRO que puxa e esmaga (assinatura da Gravidade), sem circulo
+        Shapes.blackHole(level, AbilityUtil.ground(level, c).add(0, 1.6, 0), E.color, 3.4F, 50);
         Scheduler.repeat(4, 10, i -> {
             AbilityUtil.ring(level, c, 3.5 - i * 0.6, ParticleTypes.PORTAL);
             AbilityUtil.fx(level, ParticleTypes.SQUID_INK, c.add(0, 0.5, 0), 20, 1.5, 0.02);
@@ -132,7 +134,9 @@ public final class GravityAbilities {
     private static boolean pressure(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 7.4F, 40);
+        // PRESSURE: cupula escura que se fecha sobre a area (comprime), sem circulo
+        Fx.make(level, FxEntity.DOME, AbilityUtil.ground(level, c), null, 0x2A0A4A, 7.0F, 0F, 40, FxEntity.PULSE | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.RING, AbilityUtil.ground(level, c).add(0, 0.2, 0), new Vec3(0, 1, 0), E.color, 7.0F, 0.15F, 40, FxEntity.PULSE);
         AbilityUtil.ring(level, c, 7, ParticleTypes.SQUID_INK);
         AbilityUtil.fx(level, ParticleTypes.SQUID_INK, c.add(0, 1, 0), 60, 3.0, 0.02);
         for (LivingEntity e : AbilityUtil.around(p, c, 7, 4)) {
@@ -153,7 +157,8 @@ public final class GravityAbilities {
     private static boolean flux(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 3.4F, 30);
+        // FLUX: coluna anti-gravidade (funil invertido subindo), sem circulo
+        Fx.make(level, FxEntity.FUNNEL, AbilityUtil.ground(level, c), new Vec3(0, 1, 0), E.color, 1.6F, 5.0F, 30, FxEntity.SPIN | FxEntity.RISE);
         AbilityUtil.fx(level, ParticleTypes.PORTAL, c.add(0, 0.5, 0), 60, 1.2, 0.3);
         AbilityUtil.blast(p, c, 3, 3.0F, 0, 1.1, 0);
         AbilityUtil.launch(p, p.getDeltaMovement().x, 1.4, p.getDeltaMovement().z);

@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -69,19 +70,21 @@ public final class FireAbilities {
         return true;
     }
 
+    /** Eruption: PILAR de fogo que brota no cursor (wiki: "casts a pillar of fire on the cursor"). Sem circulo: so um aviso curto no chao. */
     private static boolean eruption(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
+        Vec3 g = AbilityUtil.ground(level, c);
         AbilityUtil.sound(level, c, SoundEvents.BLAZE_SHOOT, 1.5F, 0.6F);
-        AbilityUtil.circle(level, c, ELEMENT, 3.5F, 50);
+        AbilityUtil.ring(level, g, 2.4, ParticleTypes.FLAME);   // aviso: anel de brasas antes do pilar
 
-        Scheduler.repeat(8, 5, i -> {
-            for (int h = 0; h < 14; h++) {
-                double y = c.y + h * 0.5;
-                level.sendParticles(ParticleTypes.FLAME, c.x, y, c.z, 8, 0.6, 0.1, 0.6, 0.02);
-                if (h % 3 == 0) level.sendParticles(ParticleTypes.LAVA, c.x, y, c.z, 2, 0.5, 0.1, 0.5, 0.0);
-            }
-            for (LivingEntity e : AbilityUtil.around(p, c, 2.5, 7)) {
+        Scheduler.run(10, () -> {
+            AbilityUtil.sound(level, g, SoundEvents.GENERIC_EXPLODE, 1.4F, 0.8F);
+            Shapes.pillar(level, g, ELEMENT.color, 1.6F, 13.0F, 46);
+            Fx.shockwave(level, g, ELEMENT.color, 3.5F);
+        });
+        Scheduler.repeat(12, 5, i -> {
+            for (LivingEntity e : AbilityUtil.around(p, g, 2.5, 7)) {
                 AbilityUtil.hit(p, e, 3.0F);
                 e.setSecondsOnFire(4);
                 AbilityUtil.launch(e, e.getDeltaMovement().x, 0.4, e.getDeltaMovement().z);
@@ -90,20 +93,21 @@ public final class FireAbilities {
         return true;
     }
 
+    /** Fire Pulse: atordoa e, num segundo pulso maior, empurra e fere (wiki). Duas ondas de choque em anel, sem circulo no chao. */
     private static boolean firePulse(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
+        Vec3 g = AbilityUtil.ground(level, c);
         double radius = 6.0;
 
         AbilityUtil.sound(level, c, SoundEvents.BLAZE_AMBIENT, 2.0F, 0.5F);
-        AbilityUtil.ring(level, c, radius, ParticleTypes.FLAME);
-        AbilityUtil.circle(level, c, ELEMENT, 6.4F, 32);
+        Fx.shockwave(level, g, ELEMENT.color, 5.0F);            // 1o pulso: onda baixa, atordoa
         for (LivingEntity e : AbilityUtil.around(p, c, radius, 3)) AbilityUtil.stun(e, 25);
 
-        Scheduler.run(20, () -> {
+        Scheduler.run(20, () -> {                                // 2o pulso: maior, com cupula, empurra
             AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 1.2F, 1.2F);
-            for (double r = 1.5; r <= radius; r += 1.5) AbilityUtil.ring(level, c, r, ParticleTypes.FLAME);
-            AbilityUtil.ring(level, c, radius, ParticleTypes.EXPLOSION);
+            Fx.shockwave(level, g, 0xFFE3A0, (float) radius + 1.5F);
+            Fx.make(level, FxEntity.DOME, g, null, ELEMENT.color, (float) radius, 0F, 10, FxEntity.EXPAND);
             for (LivingEntity e : AbilityUtil.around(p, c, radius, 3)) {
                 AbilityUtil.hit(p, e, 6.0F);
                 e.setSecondsOnFire(3);
@@ -115,26 +119,26 @@ public final class FireAbilities {
         return true;
     }
 
+    /** Itto Kaso: PILAR ENORME que atordoa e acerta 8 vezes (wiki). Dois pilares concentricos, bem maiores que a Eruption. */
     private static boolean ittoKaso(ServerPlayer p) {
         if (!AbilityUtil.payHealth(p, 0.2F)) return false;
 
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
+        Vec3 g = AbilityUtil.ground(level, c);
         double radius = 4.5;
 
         AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 2.0F, 0.5F);
-        level.sendParticles(ParticleTypes.EXPLOSION_EMITTER, c.x, c.y + 1, c.z, 1, 0, 0, 0, 0);
-        AbilityUtil.circle(level, c, ELEMENT, 5.2F, 56);
-        for (LivingEntity e : AbilityUtil.around(p, c, radius, 14)) AbilityUtil.stun(e, 45);
+        for (LivingEntity e : AbilityUtil.around(p, g, radius, 14)) AbilityUtil.stun(e, 45);
 
+        Scheduler.run(8, () -> {
+            Shapes.pillar(level, g, ELEMENT.color, 3.6F, 28.0F, 60);
+            Shapes.pillar(level, g, 0xFFB347, 2.2F, 32.0F, 60);
+            Fx.shockwave(level, g, ELEMENT.color, 8.0F);
+            level.sendParticles(ParticleTypes.EXPLOSION_EMITTER, g.x, g.y + 1, g.z, 1, 0, 0, 0, 0);
+        });
         Scheduler.repeat(8, 5, i -> {
-            for (int h = 0; h < 28; h++) {
-                double y = c.y + h * 0.5;
-                level.sendParticles(ParticleTypes.FLAME, c.x, y, c.z, 12, radius * 0.45, 0.1, radius * 0.45, 0.03);
-                if (h % 4 == 0) level.sendParticles(ParticleTypes.LARGE_SMOKE, c.x, y, c.z, 3, radius * 0.4, 0.1, radius * 0.4, 0.01);
-            }
-            AbilityUtil.ring(level, c, radius, ParticleTypes.LAVA);
-            for (LivingEntity e : AbilityUtil.around(p, c, radius, 14)) {
+            for (LivingEntity e : AbilityUtil.around(p, g, radius, 14)) {
                 AbilityUtil.hit(p, e, 4.0F);
                 e.setSecondsOnFire(5);
             }
