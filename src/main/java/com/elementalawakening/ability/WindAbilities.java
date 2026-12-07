@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -46,8 +47,8 @@ public final class WindAbilities {
 
     private static boolean risingWind(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
-        AbilityUtil.circle(level, p.position(), E, 2.4F, 25);
-        AbilityUtil.fx(level, ParticleTypes.CLOUD, p.position().add(0, 0.3, 0), 40, 0.6, 0.15);
+        // coluna de ar espiralando sob os pes (dash vertical), sem circulo
+        Shapes.tornado(level, AbilityUtil.ground(level, p.position()), E.color, 1.4F, 5.0F, 24);
         AbilityUtil.launch(p, p.getDeltaMovement().x * 0.3, 1.7, p.getDeltaMovement().z * 0.3);
         p.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 120, 0, false, false));
         AbilityUtil.sound(level, p.position(), SoundEvents.PLAYER_ATTACK_SWEEP, 1.0F, 0.5F);
@@ -57,8 +58,8 @@ public final class WindAbilities {
     private static boolean microburst(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 3.8F, 40);
-        AbilityUtil.fx(level, ParticleTypes.CLOUD, c.add(0, 6, 0), 60, 1.2, 0.05);
+        // MICROBURST: TORNADO que desce e estoura (assinatura do Vento: tornado/dash), sem circulo
+        Shapes.tornado(level, AbilityUtil.ground(level, c), E.color, 3.2F, 9.0F, 36);
         Scheduler.run(8, () -> {
             AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 1.0F, 1.5F);
             AbilityUtil.fx(level, ParticleTypes.POOF, c.add(0, 0.5, 0), 80, 1.8, 0.2);

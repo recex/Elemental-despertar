@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -41,7 +42,11 @@ public final class LightAbilities {
     private static boolean beacon(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 7.4F, 30);
+        // BEACON: cupula de luz que se expande e clareia tudo (sem circulo no chao)
+        Vec3 g = AbilityUtil.ground(level, c);
+        Fx.make(level, FxEntity.DOME, g, null, E.color, 7.0F, 0F, 14, FxEntity.EXPAND);
+        Shapes.beamDown(level, g, E.color, 0.5F, 18.0F, 16);
+        Fx.shockwave(level, g, E.color, 7.0F);
         AbilityUtil.sound(level, c, SoundEvents.BEACON_ACTIVATE, 1.5F, 1.5F);
         AbilityUtil.fx(level, ParticleTypes.FLASH, c.add(0, 1, 0), 1, 0, 0);
         AbilityUtil.ring(level, c, 7, ParticleTypes.END_ROD);
@@ -55,7 +60,9 @@ public final class LightAbilities {
     private static boolean wrath(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 3.4F, 40);
+        // WRATH: CHUVA de lancas de luz caindo do ceu em varios pontos (assinatura da Luz: chuva/barragem), sem circulo
+        Vec3 g = AbilityUtil.ground(level, c);
+        Shapes.skyRain(level, g, E.color, 14, 3.2, 0.32F, 16.0F, 12, true);
         Scheduler.repeat(6, 4, i -> {
             AbilityUtil.column(level, ParticleTypes.END_ROD, c, 12, 4, 0.5);
             AbilityUtil.sound(level, c, SoundEvents.BEACON_ACTIVATE, 0.6F, 1.8F);

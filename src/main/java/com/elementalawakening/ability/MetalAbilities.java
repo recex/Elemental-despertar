@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -60,9 +61,12 @@ public final class MetalAbilities {
     private static boolean spikeUpheaval(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 2.9F, 40);
         AbilityUtil.sound(level, c, SoundEvents.ANVIL_LAND, 1.0F, 0.5F);
-        AbilityUtil.column(level, ParticleTypes.CRIT, c, 6, 8, 0.3);
+        // UM ESPINHO grande de metal saindo do chao no cursor, cercado de estacas menores (wiki: "large spike"), sem circulo
+        Vec3 g = AbilityUtil.ground(level, c);
+        Shapes.spikes(level, g, E.color, 9, 1.8, 0.42F, 2.6F, 36);
+        FxEntity.spawn(level, new FxEntity.Spec(FxEntity.SPIKE).pos(g).dir(new Vec3(0, 1, 0)).color(0xE8EEF5).r(0.9F).h(7.0F)
+                .life(40).style(FxEntity.SOLID | FxEntity.RISE).grow(FxEntity.POP));
         AbilityUtil.blast(p, c, 2.5, 6.0F, 0, 1.0, 0);
         return true;
     }

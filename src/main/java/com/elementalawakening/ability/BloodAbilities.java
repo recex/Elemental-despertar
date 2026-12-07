@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -48,7 +49,9 @@ public final class BloodAbilities {
         if (!AbilityUtil.payHealth(p, 0.05F)) return false;
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 3.6F, 330);
+        // PLAGUE: POCA de sangue no chao por 16s (wiki: "puddle of blood"); circulo so como aro fino
+        AbilityUtil.circle(level, c, E, 1.8F, 330);
+        Shapes.pool(level, AbilityUtil.ground(level, c), E.color, 3.2F, 330);
         Scheduler.repeat(16, 20, i -> {
             AbilityUtil.fx(level, AbilityUtil.BLOOD_DUST, c.add(0, 0.3, 0), 40, 1.6, 0.02);
             for (LivingEntity e : AbilityUtil.around(p, c, 3, 3)) {

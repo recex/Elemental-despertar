@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -51,7 +52,9 @@ public final class LightningAbilities {
     private static boolean discharge(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 7.4F, 30);
+        // DISCHARGE: esfera de carga que cresce em volta do corpo e estoura em onda (sem circulo)
+        Fx.make(level, FxEntity.SPHERE, c.add(0, 1.0, 0), null, E.color, 1.6F, 0F, 12, FxEntity.PULSE | FxEntity.FLICKER);
+        Scheduler.run(12, () -> Fx.shockwave(level, AbilityUtil.ground(level, c), E.color, 7.0F));
         Scheduler.repeat(12, 1, i -> AbilityUtil.fx(level, ParticleTypes.ELECTRIC_SPARK, c.add(0, 1, 0), 15, 0.5 + i * 0.4, 0.3));
         Scheduler.run(12, () -> {
             AbilityUtil.sound(level, c, SoundEvents.LIGHTNING_BOLT_THUNDER, 1.5F, 1.0F);
@@ -66,7 +69,10 @@ public final class LightningAbilities {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
         Vec3 cloud = c.add(0, 5, 0);
-        AbilityUtil.circle(level, c, E, 5.4F, 170);
+        // STORMCLOUD: NUVEM de tempestade flutuando acima, com relampagos descendo (so um aro pequeno no chao)
+        AbilityUtil.circle(level, c, E, 2.4F, 170);
+        Fx.make(level, FxEntity.DOME, cloud, null, 0x3A3F5C, 5.0F, 0F, 170, FxEntity.PULSE | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.SPHERE, cloud.add(0, 0.6, 0), null, E.color, 2.2F, 0F, 170, FxEntity.FLICKER);
         Scheduler.repeat(8, 20, i -> {
             AbilityUtil.fx(level, ParticleTypes.CLOUD, cloud, 60, 2.5, 0.01);
             List<LivingEntity> list = AbilityUtil.around(p, c, 5, 8);
