@@ -1,0 +1,2345 @@
+[
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Blood",
+  "golpe": "Transfusion",
+  "descricao": "Regular Cast : Takes blood from an enemy, damaging them and healing 10% + (2% per second charged) of YOUR max health. (Enemies can block this to negate damage and heal). (Requirement Level: 1)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Blood",
+  "golpe": "Plague",
+  "descricao": "Regular Cast : Costs 5% max health. Create a puddle of blood at your cursor that lasts for 16 seconds, stunning enemies and applying a debuff which causes them to take 1.25x damage for 5 seconds. (Requirement Level: 8)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Blood",
+  "golpe": "Max cast",
+  "descricao": "Causes an explosion of blood around the nearest puddle to your cursor which heals 8% health every person hit. If there is no puddle near your cursor, create a sword of blood that goes to your cursor and explodes on impact which shatters shields.",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Blood",
+  "golpe": "Blood Barrier",
+  "descricao": "Regular Cast : Costs 10% max health. Create a barrier of blood around you, completely protecting you for 4 seconds. (Requirement Level: 15)",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Blood",
+  "golpe": "Blood Manipulation",
+  "descricao": "Regular Cast : Creates an explosion of blood around each blood puddle which summons tracking projectiles, heavily stunning enemies that are hit. If no puddles are currently summoned, instead life steal enemies in a large area around you, regaining 5% max health for every person hit.",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Blood",
+  "golpe": "Blood Sentinels",
+  "descricao": "Regular Cast : Costs 15% max health. Press \"E\" to create an orb of blood at your cursor that will attack nearby enemies. (Requirement Level: 1)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Earth",
+  "golpe": "Earthbound",
+  "descricao": "Passive: All moves must be used on solid ground, however do above average damage.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Earth",
+  "golpe": "Tremor",
+  "descricao": "Regular Cast: Cause a pillar of earth to erupt at your mouse, stunning enemies. (Requirement Level: 1)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Earth",
+  "golpe": "Earth Wall",
+  "descricao": "Regular Cast: Create a wall of earth in front of you, blocking projectiles. (Requirement Level: 8)",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Earth",
+  "golpe": "Stoneskin",
+  "descricao": "Regular Cast: Cover yourself in stone for 30 seconds, gaining 2x defense. (Requirement Level: 15)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Earth",
+  "golpe": "Fissure",
+  "descricao": "Regular Cast: Shatter the ground around you, throwing all enemies into the air and stunning in a large radius. (Requirement Level: 25)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Eclipse",
+  "golpe": "Lightfall",
+  "descricao": "Regular Cast : Channels energy from the sun to rain light spears down upon targeted area. (Requirement level: 1)",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Eclipse",
+  "golpe": "Consecration",
+  "descricao": "Regular Cast : Creates an area of light around you, constantly damaging enemies in range for 7 seconds. (Requirement level: 8)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Eclipse",
+  "golpe": "Lightblast",
+  "descricao": "Regular Cast : Reflects a beam of light to the targeted area, creating an explosion on impact which breaks shields. (Requirement level: 15)",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Eclipse",
+  "golpe": "Eclipse",
+  "descricao": "Regular Cast : Creates a massive shockwave that deals massive damage and stuns in large range after 7 second charge. (Requirement level: 25)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Eclipse",
+  "golpe": "Ritual of Balance",
+  "descricao": "Regular Cast : Pressing \"E\" sacrifices 40% of total magic energy for 20% max health regain. (Requirement level: 1)",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Fire",
+  "golpe": "Fireball",
+  "descricao": "Regular Cast: Launches a small fireball that does decent damage. Max cast shoots 4 lasers that converge and do slightly more damage.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Fire",
+  "golpe": "Eruption",
+  "descricao": "Regular Cast: Casts a pillar of fire on the cursor.",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Fire",
+  "golpe": "Fire pulse",
+  "descricao": "Regular Cast: Stuns enemies in an area, then pulses a second time, knocking enemies away and dealing damage.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Fire",
+  "golpe": "Itto Kaso",
+  "descricao": "Regular Cast: Sacrifice 1/5 of your max health to create a massive pillar that stuns enemies and does repeated damage 8 times.",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Lightning",
+  "golpe": "Thunderbolt",
+  "descricao": "Regular Cast: Shoots a bolt of lightning. (Requirement Level: 1)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Lightning",
+  "golpe": "Discharge",
+  "descricao": "Regular Cast: After a brief charge up, heavily stun enemies in a large radius. (Requirement Level: 8)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Lightning",
+  "golpe": "Stormcloud",
+  "descricao": "Regular Cast: Create a storm cloud at your cursor, occasionally stunning enemies under it. (Requirement Level: 15)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Lightning",
+  "golpe": "Lightning Cloak",
+  "descricao": "Regular Cast: Cover yourself in lightning and gain teleport dashes and a lower dash cooldown, Constantly drains mana while activated. (Requirement Level: 25)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Light",
+  "golpe": "Lightbeam",
+  "descricao": "Regular Cast : Shoots an instant beam of light. (Requirement level: 1)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Light",
+  "golpe": "Beacon",
+  "descricao": "Regular Cast : Blinds and stuns all enemies in a close radius around you. (Requirement level: 8)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Light",
+  "golpe": "Wrath",
+  "descricao": "Regular Cast : Calls down a pillar of light at your cursor, dealing damage to all enemies in range. (Requirement level: 15)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Light",
+  "golpe": "Stunning Radiance",
+  "descricao": "Regular Cast : Channels light from the sun, causing it to rain down in a large area around you, damaging enemies. Lasts for 15 seconds. (Requirement level: 25)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Light",
+  "golpe": "Blink",
+  "descricao": "Regular Cast : Pressing \"E\" Teleports the user to wherever the cursor is on screen in a show of light. Cooldown of 10 seconds. (Requirement level: 1)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Crush",
+  "descricao": "Regular Cast: Create an area of strong gravity at your cursor. Charging this move increases range and stun, and shatters shields at max charge. (Requirement level: 1)",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Push",
+  "descricao": "Regular Cast: Push enemies away and deal damage to them. At max charge this move will reflect projectile back at the opponent.",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Skyhammer",
+  "descricao": "Regular Cast: Crash down into the earth. Depending on height used, impact will gain range, stun and damage. Must be in the air to use this.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Rise",
+  "descricao": "Regular Cast: Throw a singularity that bounces once, then lifts up the surrounding ground in a large area.",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Fall",
+  "descricao": "Regular Cast: Cause debris stopped by rise to launch in the direction of your mouse.",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Pressure",
+  "descricao": "Regular Cast: Send out gravitational waves that impair the vision of enemies in range and briefly stun them. In addition projectiles in the area will be crushed into the ground.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Flux",
+  "descricao": "Pressing E will activate Flux. It costs 10% max mana. Launch yourself into the air, creating a small AoE(no damage) that launches people under you. (Requirement: level 1)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Gravity",
+  "golpe": "Singularity",
+  "descricao": "Passive Ability. Whenever damaged, there is a small chance you will enter a state of immense gravity for 8 seconds, gaining 2x defense. (Requirement: level 0)",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Metal",
+  "golpe": "Metal Blast",
+  "descricao": "Regular Cast : Launches a small rock which explodes on impact. If you charge for longer, it creates a minefield of protruding metal spikes as well on impact. (Requirement level: 1)",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Metal",
+  "golpe": "Magnetism",
+  "descricao": "Regular Cast : Creates a medium AOE blast which flings enemies away and does medium damage. (Requirement level: 8)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Metal",
+  "golpe": "Spike Upheaval",
+  "descricao": "Regular Cast : Causes a large spike to come out of the ground at your cursor. Sends enemies upwards. (Requirement level: 15)",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Metal",
+  "golpe": "Metal Bombardment",
+  "descricao": "Regular Cast : Drops large metal rocks in targeted area. Hold to charge longer which increases the area of effect. (Requirement level: 25)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Metal",
+  "golpe": "Metal Rod",
+  "descricao": "Regular Cast : Pressing E drops a metal rod at your cursor that stuns, costing 10% max mana. (Requirement level: 1)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "Sphere of Distortion",
+  "descricao": "Regular Cast : Shoot a fast-moving projectile that creates a large explosion on impact. (Requirement level: 1)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "Sphere of Fracture",
+  "descricao": "Regular cast : Create a sphere of chaotic energy at your cursor. (Requirement level: 8)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "Sphere of Collapse",
+  "descricao": "Regular Cast : Creates a projectile that sends targets to the b̸̨̲̳̦̮̄̎ê̴͔l̴͔͈̰̈́̂̌̆͠o̸̜̗̬͈̕ͅw̸͈̤̙̄̓̃̍́, upon return they will take heavy damage. (Requirement level: 15)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "Dissonance",
+  "descricao": "Regular Cast : Send a shockwave out that stuns and launches enemies into the air. (Requirement level: 25)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "Traveler",
+  "descricao": "Regular Cast : Gain teleport dashes for a period of time and regenerate 20% of your max health and gain 1.5x damage for 15 seconds. (Requirement level: 35)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "The Black Sun",
+  "descricao": "Regular Cast : Create a singularity That unleashes devastating attacks. (Requirement level: 50)",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Reality Collapse",
+  "golpe": "Collapse",
+  "descricao": "Collapse into yourself, and teleport to your cursor. Upon arrival, create an explosion. (Requirement level: 1)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Water",
+  "golpe": "Water Blast",
+  "descricao": "Regular Cast: A projectile of water which creates a lump of water upon impact. (Requirement Level: 1)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Water",
+  "golpe": "Water Bomb",
+  "descricao": "Regular Cast: A projectile of water which explodes into a pillar of water upon impact. (Requirement Level: 8)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Water",
+  "golpe": "Geyser",
+  "descricao": "Regular Cast: Creates an eruption of water from the ground at the user's cursor. Max cast creates a sword which does extra damage at the cursor. (Requirement Level: 15)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Water",
+  "golpe": "Evaporation",
+  "descricao": "Regular Cast: Creates an AOE effect of steam at the cursor which stuns and damages players caught in it. (Requirement Level: 25)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Wind",
+  "golpe": "Gale",
+  "descricao": "Regular Cast: Creates a small wind blast from your hand that does knockback. Max cast creates a tornado at the area hit which pulls people in.",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Wind",
+  "golpe": "Rising Wind",
+  "descricao": "Regular Cast: Propels the player into the sky, can be used to induce airbourne. Max cast makes you get flung higher",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Wind",
+  "golpe": "Microburst",
+  "descricao": "Regular Cast: Creates a large amount of wind to slam onto your cursor.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Wind",
+  "golpe": "High Pressure Bomb",
+  "descricao": "Regular Cast: Charge a large amount of wind above you, and then unleash a bomb that deals massive damage. Attacks on the cursor.",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Wind",
+  "golpe": "Airbourne",
+  "descricao": "Spells used whilst mid air do 1.25x more damage",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Revert",
+  "descricao": "Regular Cast : Using this while hovering over a player with an active timeline will send them back to their timeline and cancel spells being cast. You can use this on yourself. If used on yourself, your health and mana will also be reset to your timeline. If the player does not have a timeline, instead create a delayed explosion around the person, the explosion will the bigger if casted on yoursel",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Temporal Shift",
+  "descricao": "Regular Cast : Costs 25% max mana. If attacked when used, teleport to the enemy and strike them with a beam. (Requirement Level: 8)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Time Bomb",
+  "descricao": "Regular Cast : Create a large projectile. Upon impact, the projectile will explode and damage but also leave a zone behind. If players in the zone have a timeline, consume the timeline and fire a beam of energy from a time portal at that player. (Requirement Level: 15)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Interdiction",
+  "descricao": "Regular Cast : After a delay, freeze enemies in range. All damage taken during this time will be registered after 6 seconds, and multipled by 1.5x. Max Cast: Open a time rift above your cursor, causing a massive explosion.(Requirement Level: 25)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Fast Forward",
+  "descricao": "Regular Cast : While activated, gain 1.75x speed. Dashing while this is activated will instead teleport you a short distance to your cursor. (Requirement Level: 35)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Timeline Destruction",
+  "descricao": "Regular Cast : Costs 15% max mana, destroy all timelines around you, teleporting players back to them in the process before creating multiple time portals blasting them with a barrage energy beams. (Requirement Level: 60)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-awakening",
+  "elemento": "Time",
+  "golpe": "Timeline Divergence",
+  "descricao": "Regular cast : Costs 15% max mana. Press E while hovering over a player will split their timeline. Other abilities manipulate timelines. A player can only have one active timeline. Using this on a player with an active timeline will reset their timeline to their new position. You can use this on yourself. (Requirement Level: 1)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Angel",
+  "golpe": "Divine Arrow",
+  "descricao": "User grows angel wings and then creates a magnificent bow that fires a glowing arrow made of light to deal high damage.\" The user rises up into the air (if the spell has been cast while they're on the ground), get locked in place, and charge a fast-moving arrow made of light. The spell has two hitboxes: The arrow, and the explosion. The explosion deals 200 (275 if fully charged) damage. The arrow ",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Angel",
+  "golpe": "Quill Daggers",
+  "descricao": "User raises off the ground, firing 10~ heat-seeking quills from their wings. This will launch the caster backwards and deal medium damage to opponents.\" The user is locked in place, grows angel wings, and then flaps them forward, launching them backwards, and firing 14 (18 if fully charged) quills at their mouse cursor's position, homing in on enemies and doing 26 damage each. If an enemy is close",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Angel",
+  "golpe": "Flash Slash",
+  "descricao": "User grasps a holy sword and flies in the direction of their mouse cursor to deal low damage and steal mana. User has the ability to strike up to 4 opponents if done consecutively.\" The user gains wings and a sword, and then dashes into the cursor's direction at the highest point of the dash. If the user hits an enemy, the enemy will take 175 damage, have their Mana drained, and give the stolen Ma",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Angel",
+  "golpe": "Angelic Aura",
+  "descricao": "User casts a glowing aura that grants them a speed boost, heals them over time, and converts their dodge moves into a teleporting ability.\" The user will be locked in place and charge up an aura (they will be unable to move or use their other spells, but all damage taken is reduced during this process). After the user has finished charging, they will be able to move and use their spells again, the",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Aurora",
+  "golpe": "Polar Projection",
+  "descricao": "User casts a small set of explosions that deal a high amount of damage\" The user shoots 3 (or 6 if charged for at least about 0.6 seconds) fast colorful beams at the user's direction that explode upon impact, doing 90 damage (or 70 damage if fully charged) per beam to nearby enemies. Charging the Spell will increase the number of beams fired and their range, but will also lower the damage each bea",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Aurora",
+  "golpe": "Light Emission",
+  "descricao": "User can teleport to wherever they desire with a beam of light from the sky. Hitting a player results in the ability to teleport again.\" The user surround themselves in a multicolored beam of light and then teleports them to their cursor's direction, doing 125 damage to enemies at their destination upon arriving, along with temporarily blinding them and knocking them a slightly short distance away",
+  "tipo_wiki": "Transportation",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Aurora",
+  "golpe": "Gleaming Borealis",
+  "descricao": "User summons a beam from above capable of hurting players and shielding themself, the ray also consumes projectiles and grows larger to consume victims in large.\" The user summons a large colorful beam of light that surrounds them, follow their cursor, and catch enemies and slightly elevate them into the air, doing 14 damage to them over time. The beam can also absorb certain enemy projectiles to ",
+  "tipo_wiki": "AoE",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Aurora",
+  "golpe": "Empyrean Rain",
+  "descricao": "User pulls light from above to rain down bullets that deal medium damage.\" The user pulls down 10 multicolored lights from above that land on the user's cursor's location, exploding upon landing and doing 42 damage each. * Costs 900 Shards, Consumes 350 Mana, and has a 6-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Acid",
+  "golpe": "Acid Rain",
+  "descricao": "User fires medium damage balls of acid that spawn into more balls of acid on impact, leaving toxic puddles behind.\" Shoots 5 (or 10 if fully charged) acid bullets at the user's cursor's location that are affected by gravity and create acid puddles upon impact, doing 32 damage per bullet and creating extra acid bullets (that do not deal damage) to create even more acid puddles. The puddles will dea",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Acid",
+  "golpe": "Septic Splatter",
+  "descricao": "User can charge up to become a controllable puddle of acid that will absorb and then tackle any enemy that they touch and deal low damage.\" Transforms the user into an acid puddle and quickly moves them into the direction of their cursor's location, leaving behind acid puddles at the user's last location before the Spell was cast, along with grabbing any enemies that get hit by the user and knocki",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Acid",
+  "golpe": "Sewer Burst",
+  "descricao": "Users' mouse cursor can control the location of an acidic tornado that will deal medium damage and splatter opponents screens.\" Causes a large geyser of acid to burst out of the ground at the user's cursor's location, which suspends enemies in the air, covers their screen in acid splatters, deals 37 damage to them over time, and occasionally launches them into the air, doing 246 damage. This Spell",
+  "tipo_wiki": "AoE",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Acid",
+  "golpe": "Corrosive Stream",
+  "descricao": "User will create a controllable puddle of acid that when touched will become a bubble that grabs an opponent and deals high damage.\" Surrounds the user in an acid puddle, and then summons another acid puddle that follows the user's cursor, which creates even more acid puddles, and can grab enemies and lift them up into the air, stunning them, before releasing them and doing 250 damage. The control",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Chaos",
+  "golpe": "Chaos Zone",
+  "descricao": "User casts bullets of chaotic energy from another realm and then releases them into the direction of their choice.\" The user summons 12 harmless black orbs that move into the direction of the user's cursor's location, which then turn red and are fired at the location of the user's cursor, exploding upon impact and doing 33 damage each. * Consumes 300 Mana, and has a 7-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Chaos",
+  "golpe": "Space-Time Rupture",
+  "descricao": "'User splits space and time and uses it to expel a close range beam from above.\" The user summons three red beams from above that follow the user's cursor, creating multiple explosions upon contact with a solid object that deal 17 damage each, before releasing one last slightly larger explosion that deals 130 damage. The Spell can deal about 550 damage overall. The range of the beams slowly increa",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Chaos",
+  "golpe": "Disorder Ignition",
+  "descricao": "User grabs their opponent and ignites them with chaotic flames that deplete mana and stamina while also leeching health. Press Y to swap places with your opponent.\" The user grabs the nearest enemy, lifts them up into the air, and then kicks them back, doing 125 damage and igniting them with black and purple flames, along with draining 174 Mana and 161 Stamina from them and creating a black line b",
+  "tipo_wiki": "Contact",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Chaos",
+  "golpe": "Order Break",
+  "descricao": "'User casts a strong blast that deals more damage the closer they are to their opponent.\" The user shoots a large, long, and narrow pink laser into the direction of the user's cursor's location, doing constant 90 damage to enemies and knocking them back. The damage and the knockback increases the closer the enemy is to the user, doing up to a maximum total of about 360 damage. * Costs 1100 Shards,",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Creation",
+  "golpe": "Spear Thrust",
+  "descricao": "Summon an energy based spear to dash toward and strike your enemies.\" The player summons a purple spear in their hand that takes two seconds to charge, and then rush forward instantly, dealing 250 damage, knocking and stunning opponents. This spell can be aimed to the air. * Consumes 225 Mana and has a 5 second cooldown",
+  "tipo_wiki": "Transportation",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Creation",
+  "golpe": "Knife Barrage",
+  "descricao": "Backflip and throw several magic enchanced knives that explode on contact.\" The user backflips and throws 15 knives that deal 18 damage each, scattering as they travel. Charging this spell shoots out 25 knives and makes the user backflip higher. * Costs 900 Shards, Consumes 250 Mana and has a 4 second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Creation",
+  "golpe": "Chain Pull",
+  "descricao": "Summon a magic infused chain to grab and pull your enemy towards you and strike them with a powerful punch. The user fires a purple chain. If it hits a player, the user will pull the target towards the caster and punches them, dealing 275 damage and knockback. The chain can also go through walls. * Costs 1400 Shards, Consumes 325 Mana and has a 10 second cooldown}} == Trivia == *The medal is loose",
+  "tipo_wiki": "Projectile",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Creation",
+  "golpe": "Continuous Strikes",
+  "descricao": "Choose between two attacks, summon a gigantic greatsword and swing it around or summon a chain to trap and cut your enemies down.\" The player has two choices, a sword, or a \"multi-equipment barrage.\" The activation for the sword is to be moving and use it, and the activation for the stun attack is to stand in place. When using the sword mode, the user will summon a large greatsword and will swing ",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Darkness",
+  "golpe": "Somber Brisk",
+  "descricao": "User shoots out bullets of darkness that do low damage but slowly feed on the casters opponent.\" The user shoots 10 (15 if fully charged) black and green projectiles at the cursor's direction, exploding upon impact and doing 30 damage to enemies that were hit, along with inflicting a \"poison\" effect that will constantly deal damage over time. The \"poison\" effect starts dealing 3 damage over time, ",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Darkness",
+  "golpe": "Murky Missiles",
+  "descricao": "User directs medium damage missiles of darkness with their mouse cursor.\" The user fires 15 dark shadow projectiles above the cursor's location, doing 20 damage per missile to enemies that were hit. The Spell will deal less damage the further the enemy is away from the center of the Darkness medal/symbol that is spawned by the Spell. The missiles also create green flames upon exploding, but like S",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Darkness",
+  "golpe": "Deprived Eradication",
+  "descricao": "User heals them self if an opponent is nearby to steal health from.\" Surrounds the user in a pillar of darkness that will deal 144 damage (or 235 damage if fully charged) to nearby enemies, along with stealing Health from them, healing the user 144 Health (or 235 Health if fully charged). Charging the Spell increases the damage dealt and Health stolen. It takes about 5 seconds to fully charge the ",
+  "tipo_wiki": "Healing",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Darkness",
+  "golpe": "Void of Terror",
+  "descricao": "User activates a wicked close range attack that will deal high damage.\" Kicks the nearest enemy twice, doing 30 damage from the first kick and 38 damage from the second kick, and then stuns the enemy and slowly lifts them up into the air, before striking them with a beam of darkness that deals 250 damage, doing 318 damage overall. If the enemy is high enough above the ground when the Spell has bee",
+  "tipo_wiki": "Contact",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Dragon",
+  "golpe": "Soaring Upheaval",
+  "descricao": "User grows wings and soars in the forward direction of their mouse cursor while also firing two moderate damage bullets.\" The user grows dragon wings, flies a short distance into the cursor's location, and fires 2 projectiles at their cursor's location that explode upon impact and deal 170 damage each. * Consumes 350 Mana, and has a 6-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Dragon",
+  "golpe": "Fuming Whack",
+  "descricao": "User grows a tail, charges in the direction of their mouse cursor, and then \"throws\" their opponent airborne and whacks them back down with their tail to deal medium damage.\" The user gains dragon horns and a tail and lunges into the direction of their cursor's location, grabbing anyone in their path. Enemies that get hit by this Spell will be lifted up into the air by the user and then knocked ba",
+  "tipo_wiki": "Contact",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Dragon",
+  "golpe": "Formidable Roar",
+  "descricao": "User lets out an enormous roar that damages nearby opponents, slows down their movement, and distorts their screens to become a tinted dark blue.\" The user lets out a loud roar, dealing 200 damage to enemies near the user, along with stunning them, knocking them away, and applying a dark blue tint on their screen. * It costs 750 Shards, consumes 275 Mana, and has an 8-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Dragon",
+  "golpe": "Dragon's Ember",
+  "descricao": "User shoots out a smoky breath of fire that deals high damage and will leave their screen smoky if they are inside of it while it is still smoky.\" The user shoots out a large cloud of smoke into the direction the user's cursor's location, which goes through solid objects and causes dense fog to surround enemies inside the cloud, before bursting into flames, doing 220 damage and applying burn damag",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Crystal",
+  "golpe": "Lucid Rift",
+  "descricao": "User shoots crystals that multiply the further they fly and deal medium damage.\" The user shoots 5 (or 7 if fully charged) bursts of 5 crystals that spread out from each other the further they travel and explode upon impact, doing 10 damage per crystal to enemies that were hit. The Spell shoots a total of 25 crystals (or 35 crystals if fully charged). * Consumes 200 Mana, and has a 4-second cooldo",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Crystal",
+  "golpe": "Luminous Dispersion",
+  "descricao": "User's mouse cursor controls a force of crystals that will emerge from the ground and deal medium damage.\" The user summons a large cluster of crystals from the ground at the cursor's location, which trips and deals 220 damage to enemies hit by it. The user can charge this Spell to increase the size of the crystals and change the spot of where they will appear. * Costs 250 Shards, consumes 350 Man",
+  "tipo_wiki": "AoE",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Crystal",
+  "golpe": "Crystal Armament",
+  "descricao": "User creates a crystal of protection that will also deal a low amount of damage to those nearby.\" The user encases themselves in a giant shield made of crystals, reducing all damage dealt to them by 80%, and shoots 20 crystal projectiles at nearby enemies that deal 15 damage each. The shield then shatters, stunning and doing 125 damage to enemies that were close enough. This Spell can deal up to 4",
+  "tipo_wiki": "Shielding",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Crystal",
+  "golpe": "Gleaming Harmony",
+  "descricao": "User creates a large crystal that will heal themself and nearby party members.\" The user summons a large crystal above them that will heal them 13 Health (and 10 Health to their nearby party members) over time as long as they're within range for about 10 seconds. The Spell heals the user and their party members at a rate of 26 Health and 20 Health per second respectively, healing up to a total of ",
+  "tipo_wiki": "Healing",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Earth",
+  "golpe": "Aciculated Spikes",
+  "descricao": "User pulls earth from the ground in the direction of their mouse cursor that deals medium damage.\" The user locks in place, kneels down, and raises a line of spikes from the ground in the cursor's direction, dealing 280 damage to any enemies that were hit, along with briefly tripping and slightly knocking them up. Charging the spell will increase the length of the line of spikes, taking about 2 se",
+  "tipo_wiki": "Projectile",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Earth",
+  "golpe": "Rock Fist",
+  "descricao": "Users fist joins with the earth to bring a high damage transportation move to someone nearby.\" The user punches the ground, turning their hand into a large stone fist, and then leaps in their cursor's direction, causing an explosion to occur upon landing, dealing 300 damage to enemies within the explosion radius, as well as stunning and slightly pulling them to the center of the explosion. The use",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Earth",
+  "golpe": "Rocks Avalanche",
+  "descricao": "User pulls earth from below the ground and throws it in the direction of their mouse cursor to deal medium damage.\" The user locks in place and throws 7 (or 11 if fully charged) large brown rock blocks in the direction of their cursor, doing 60 damage per rock to enemies that were hit. The rocks slide along surfaces and only explode upon hitting an enemy. They are also capable of blocking certain ",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Earth",
+  "golpe": "Rock Armor",
+  "descricao": "User transforms and takes on the protection of earth raising their defense and lowering their speed.\" The user's skin turns grey, granting them a brief effect that reduces all damage taken by 40% while also significantly slowing them down. The effect is only active for 30 seconds. * Costs 175 Shards, consumes 400 Mana, and has a 60-second cooldown",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Explosion",
+  "golpe": "Concentrated Blast",
+  "descricao": "User casts a strong blast that will make a crater on the surface below.\" The user fires a large fast moving orange projectile at the cursor's direction that explodes upon impact, knocking away enemies that are within its explosion radius and doing 350 damage to them, along with leaving behind a crater. The location of where the projectile will be fired at cannot be changed the moment the Spell has",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Explosion",
+  "golpe": "Consecutive Explosions",
+  "descricao": "User selects multiple areas where a delayed explosive will detonate.\" Creates 10 flashing harmless white spheres at the user's cursor's location that then explode, doing 42 damage each. This Spell can deal 420 damage overall. Unlike most Select-type AoE Spells, this Spell can be aimed into the air. * Consumes 275 Mana, and has an 8-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Explosion",
+  "golpe": "Explosive Leap",
+  "descricao": "User will transported forward, backward, or upward depending on their movement direction and create an explosion beneath them in the process.\" The user leaps into the air in the cursor's direction and sets off a small blue explosion that deals 140 damage and stuns enemies. The location of where the explosion is set off is determined by which direction the user is moving into. If the user is moving",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Explosion",
+  "golpe": "Combustion",
+  "descricao": "User quickly absorbs all projectiles and uses the damage from those projectiles to create a stronger close-range explosion.\" The user summons a white sphere in front of the user that can absorb enemy projectiles before creating an explosion that will damage enemies and knock them away. The explosion's damage is determined by how many projectiles it has absorbed, doing 142 damage at minimum with no",
+  "tipo_wiki": "Shielding",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Fire",
+  "golpe": "Consecutive Fire Bullets",
+  "descricao": "User fires low damage fire bullets that turn the area they touch on fire.\" Shoots 10 (or 20 if fully charged) fire bullets at the user's cursor's location that explode upon impact, doing 20 damage to nearby enemies, as well as leaving behind flames at the impact area that deal 20 burn damage over time. Charging the Spell increases the number of fire bullets shot. The burn damage can do 240 damage ",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Fire",
+  "golpe": "Great Fire Blast",
+  "descricao": "User creates a high damage fireball that results in a wall of fire on impact\" Fires a large fireball that moves at medium speed at the user's cursor's location, which explodes upon impact, dealing 350 damage to enemies within the explosion radius and creating a patch of fire that deals 20 burn damage over time. The user can ride the fireball (and possibly travel a long distance) by casting the Spe",
+  "tipo_wiki": "Projectile",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Fire",
+  "golpe": "Blaze Column",
+  "descricao": "Users' mouse cursor erupts in a column of fire that deals a medium amount of damage and issues a quick stun\" A fire column erupts at the user's cursor's location, doing 150 damage to enemies that were hit by it, along with stunning them, and applying a burn effect to them that starts dealing 20 damage over time, which then lowers by 2 points, doing about 110 damage overall from the burn effect, an",
+  "tipo_wiki": "AoE",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Fire",
+  "golpe": "Flame Body",
+  "descricao": "User transforms on fire and becomes unable to take burn damage. While on fire, your moves will be stronger and damaging other players or receiving damage from opponents will result in a speed boost\" The user sets themselves on fire and turns their skin color orange. For the duration of the Spell's effects, the user will become immune to taking damage from Fire's flames, and gains a speed boost whe",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Grass",
+  "golpe": "Spore Bombs",
+  "descricao": "User shoots 3 large spore bombs that deal a low amount of damage each but will heal the caster if they hit their opponent.\" Shoots 3 beige bombs that explode upon impact with an enemy or any solid object (except when colliding with certain Spells, in which they dissipate harmlessly). Each bomb deals 90 damage upon impact (up to a total of 270 damage) and heal the user 30 Health points per bomb per",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Grass",
+  "golpe": "Poison Needles",
+  "descricao": "User quickly fires several poison needles that do a low amount of damage and deliver a stun.\" Rapidly fires a barrage of 20 (or 40 if fully charged) small purple needles that deal 20 damage each and move extremely fast, tripping those who collide with them for a short period. The tripping effect stacks with each needle, which is also able to suspend targets in the air. The needles will dissipate h",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Grass",
+  "golpe": "Vine",
+  "descricao": "User creates a vine to pull users towards them, which damages the player and heals the caster.\" Shoots out a vine that pulls the user to any solid object (that isn't a Spell) it hits. If the vine hits an enemy first, it will deal 125 damage and pull them towards the user (or fling the target behind them). The vine also heals the user upon successfully hitting an enemy (the Spell heals a minimum of",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Grass",
+  "golpe": "Leaf Storm",
+  "descricao": "User creates a tornado of leaves that can be pointed in the direction of their mouse cursor that deals medium damage and throws users into the air.\" Summons a tornado of leaves that surrounds the user and then shoots it into the direction of their cursor's location, doing 250 damage to enemies that were hit by it, along with throwing them up into the air, and tripping them for about 3 seconds. The",
+  "tipo_wiki": "AoE",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Gravity",
+  "golpe": "Gravitational Exertion",
+  "descricao": "User creates a slow to form but long range blast that will pull players in the direction it travels and deal medium damage.\" The user charges up a purple energy projectile and shoots it at the cursor's location, exploding upon impact and doing 300 damage to enemies that were hit, along with tripping them and pulling them to the center of the explosion. If an enemy is close enough to the projectile",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Gravity",
+  "golpe": "Gravital Globe",
+  "descricao": "User creates a shield that will do low damage to nearby players and reflect incoming projectiles.\" The user creates a large purple energy shield around them, doing 75 damage (100 damage after about 3.3 seconds after being cast) to enemies that make contact with it along with tripping them, the shield will also reflect certain enemy projectiles, these reflected projectiles will not harm the user, b",
+  "tipo_wiki": "Shielding",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Gravity",
+  "golpe": "Gravitational Field",
+  "descricao": "User's mouse cursor creates a ball with gravitational pull to the nearest player that will deal medium damage.\" The user creates a large purple ball of energy above the cursor's location that will follow nearby enemies and pull them in. Enemies that get pulled in will take 150 damage, and will take 30 damage over time while they're trapped inside the ball, taking up to a total of 330 damage. *Cost",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Gravity",
+  "golpe": "Inertia",
+  "descricao": "User's gravity decreases and they become immune to stuns for a brief period of time.\" The user gets engulfed in purple particles and will have their gravity lowered, allowing them to jump higher and stay in the air for longer, along with becoming immune to certain stuns. The effects last for about 13 seconds. After approximately 15 seconds after the Spell has been cast, enemies near the user will ",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Lava",
+  "golpe": "Scorching Basalt",
+  "descricao": "User fires a large amount of medium damage bullets that have a heavy weight to them.\" Shoots 9 (or 16 if fully charged) lava bullets at the user's cursor's location, which explode upon impact, doing 25 damage per bullet to nearby enemies, as well as creating pools of lava that deal 30 burn damage over time to enemies standing in them. * Consumes 200 Mana, and has a 5-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Lava",
+  "golpe": "Incinerating Burst",
+  "descricao": "User shoots a fast traveling burst of lava that can potentially do high damage.\" Shoots a burst of lava into the direction of the user's cursor's location, which goes through solid objects, blocks certain projectiles, and trips enemies that were hit, along with doing 30 damage over time to them (doing up to a total 300 damage). * Costs 200 Shards, consumes 350 Mana, and has an 8-second cooldown",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Lava",
+  "golpe": "Magma Drop",
+  "descricao": "User stuns the target and rains lava upon them dealing high damage.\" Grabs the nearest enemy, doing 80 damage to them, along with stunning and slightly knocking them back, then rains down 15 lava bullets on them that deal 20 damage each, doing a total of 380 damage. * Costs 300 Shards, consumes 300 Mana, and has a 10-second cooldown",
+  "tipo_wiki": "Contact",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Lava",
+  "golpe": "Volcanic Eruption",
+  "descricao": "User shoots pulses of lava columns in an outwards direction dealing medium damage and a brief stun.\" Erupts multiple lava columns around the user that trip, slightly knock up, and deal 200 damage to enemies that were hit, along with leaving behind lava pools that cover a large area, which deal 35 burn damage over time to enemies standing in them. * Costs 400 Shards, consumes 350 Mana, and has a 7-",
+  "tipo_wiki": "AoE",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Light",
+  "golpe": "Auroral Blast",
+  "descricao": "User fires a medium speed blast that has the potential to do high damage.\" The user fires a yellow beam of light at the user's cursor's location, exploding upon impact and doing 285 (330 if fully charged) damage to enemies that were hit. Charging the Spell will increase the beam's range, traveling speed, and damage. * Consumes 250 Mana, and has a 4-second cooldown",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Light",
+  "golpe": "Orbs of Enlightenment",
+  "descricao": "User creates a copious amount of light orbs that are fired with a large spread that can potentially do a large amount of damage.\" The user shoots 11 (20 if fully charged) orbs of light at the user's cursor's location, exploding upon impact and doing 27 damage per orb. Charging the Spell will increase the amount of orbs fired. * Costs 250 Shards, consumes 300 Mana, and has an 8-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Light",
+  "golpe": "Amaurotic Lambent",
+  "descricao": "User creates a ball of light that damages and blinds nearby users.\"}} The user creates a ball of light that surrounds them, doing 250 damage to nearby enemies, along with blinding and stunning them. * Costs 350 Shards, consumes 300 Mana, and has a 9-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Light",
+  "golpe": "Scintillant Rejuvenation",
+  "descricao": "User activates sun rays to rejuvenate a large amount of health for themself and party members.\" The user summons a beam of light that will heal the user and their nearby party members 100 Health (or 250 Health if fully charged). Charging the Spell increases the amount of Health regained. It takes about 10 seconds to fully charge the Spell. * Costs 500 Shards, consumes 450 Mana, and has a 12-second",
+  "tipo_wiki": "Healing",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Ice",
+  "golpe": "Flurry Heave",
+  "descricao": "User throws magic ice projectiles at targets which each deal medium damage.\" The user shoots 7 (or 13 if fully charged) ice projectiles at the cursor's location that explode upon impact, dealing 33 damage per projectile to nearby enemies. * Consumes 175 Mana, and has a 2-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Ice",
+  "golpe": "Frozen Incursion",
+  "descricao": "User freezes opponents and then throws high damage ice shards at their target.\" The user grabs the nearest enemy, freezes and deals 80 damage to them, then shoots around 15-16 ice shards at them that deal 11 damage each, doing about 245-265 damage overall. * Costs 200 Shards, consumes 350 Mana, and has a 10-second cooldown",
+  "tipo_wiki": "Contact",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Ice",
+  "golpe": "Glaze Whail",
+  "descricao": "User fires a medium damage blast that will freeze opponents.\" The user shoots a beam of ice at the cursor's location, which explodes upon impact, freezing and dealing a total of about 151 damage (about 125 from the explosion, 13 over time) to enemies within the explosion, along disabling their ability to use their Spells. Charging the Spell will increase the beam's range and total damage to about ",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Ice",
+  "golpe": "Perilous Hail",
+  "descricao": "User creates a platform of ice beneath nearby players that deals medium damage and will knock them down.\" The user creates a platform of ice below them that quickly expands, knocking away and dealing 250 damage to enemies that were hit, along with tripping them. Using the Spell high enough from the ground will instead create a large ice sphere that will blind and deal 150 damage to nearby enemies.",
+  "tipo_wiki": "AoE",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Illusion",
+  "golpe": "Ace Up The Sleeve",
+  "descricao": "User fires zigzagging playing cards to deal low damage that also alters players' ability to move.\" The user shoots 4 playing cards at the cursor's direction that zigzags around and bounce off solid objects and automatically explode when they're near an enemy, doing 83 damage per card dealing 332 damage in total and temporarily reversing the enemy's controls for about 4 seconds. * Consumes 225 Mana",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Illusion",
+  "golpe": "Trichotomy",
+  "descricao": "User becomes a beam of light that will then use magic mirrors to transport the user in the direction of their mouse cursor position and create 2 other clones of themselves.\" The user becomes a beam of light, dashes into their cursor's direction and into a mirror, randomly moves into one of 3 directions (diagonally left, straight forward, or diagonally right), and creates 2 clones that will mimic t",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Illusion",
+  "golpe": "Refraction",
+  "descricao": "User fires a beam that reflects off multiple mirrors that deal medium damage and create a dense darkness around their opponent.\" The user summons multiple mirrors into the air in the direction of the cursor's direction, and then fires a red beam that will bounce off the mirrors and land on the user's cursor's location, exploding upon impact and doing 250 damage to enemies that were hit, along with",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Illusion",
+  "golpe": "Illusive Atake",
+  "descricao": "User's mouse cursor is used to spawn a clone of themselves and any opponent that approaches it will be damaged and pulled toward the original casting location.\" The user summons an immobile clone of the user at their cursor's location, which can pull nearby enemies towards the user's location when the Spell was cast, before knocking them away and doing 130 damage to them. *Costs 1111 Shards, consu",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nightmare",
+  "golpe": "Horrifying Heads",
+  "descricao": "Shoots several skulls in rapid fire that steal some of the damage you do.\" The user shoots 5 (10 if fully charged) red skulls at the cursor's direction that explode upon impact, doing 50 damage per skull to enemies that were hit, along with stealing Health from them, healing the user 8 Health per skull. Charging the Spell will increase the number of skulls fired. * Consumes 250 Mana, and has a 5-s",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nightmare",
+  "golpe": "Skeleton Swarm",
+  "descricao": "Creates a swarm of skeletons that surround you and attack nearby players.\" The user summons 3 skulls, one red, one black, and one purple, that hover around the user and shoot small white projectiles at nearby enemies that explode upon impact, doing 30 damage per bullet. The skulls last for 40 seconds. * It costs 350 Shards, consumes 400 Mana, and has a 50-second cooldown",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nightmare",
+  "golpe": "Skeleton Grab",
+  "descricao": "Summons a skeleton that spawns where you click that drags the nearest player and attacks.\" The user summons Nightmare's medal/symbol at the cursor's location, which then summons a skeleton that will pull in a single nearby enemy and deal 40 damage to them multiple times, doing 240 damage overall. * It costs 500 Shards, consumes 350 Mana, and has a 10-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nightmare",
+  "golpe": "Bloodcurdling Blast",
+  "descricao": "Shoots a blast that damages and freezes enemies in fear.\" The user shoots a large slow black skull at the cursor's direction that creates a large explosion upon impact, doing 300 damage to enemies that were hit, along with freezing them in place, turning them into a skeleton, and inverting all colors on their screen. This Spell can be charged. * It costs 750 Shards, consumes 400 Mana, and has an 8",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nature",
+  "golpe": "Nature's Essence",
+  "descricao": "The User shoots bullets that multiply in numbers as they travel capable of dealing high damage.\" Fires a large green bullet at the user's cursor's location, which explodes upon impact, doing 276 damage to enemies that were hit. After traveling a certain distance, the green bullet will create 3 smaller yellow bullets that deal 100 damage each and spread out, these yellow bullets can also create 3 r",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nature",
+  "golpe": "Vine Trap",
+  "descricao": "User wraps opponents in a mouse cursor controlled vine that will stun opponents and deal low damage.\" Pulls out a vine from the ground at the user's cursor's location, which will trap and deal 50 damage to an enemy that was hit by it. The enemy will still be able to use their Spells when trapped. * Costs 200 Shards, consumes 250 Mana, and has an 8-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nature",
+  "golpe": "Nature's Blessing",
+  "descricao": "The User initiates a healing process that heals small amounts of damage over time.\" The user gets locked in place, and then surrounds them and their nearby party members with a white and green beam, which grants them a temporary healing effect that heals 10 Health over time (20 Health per second) and lasts for about 7.5 seconds, healing about 150 Health in total. * Costs 300 Shards, consumes 400 M",
+  "tipo_wiki": "Healing",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Nature",
+  "golpe": "Spiky Shield",
+  "descricao": "User forms a brief shield capable of absorbing damage that can also deal medium damage and push nearby users away.\" The user forms a large green barrier with spikes around the user, which will stun and knock away enemies that make contact with it, along with dealing 200 damage to them. The shield also reduces all damage the user takes by 80% (excluding DoT (Damage-over-Time)). * Costs 400 Shards, ",
+  "tipo_wiki": "Shielding",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Phoenix",
+  "golpe": "Ash Pulse",
+  "descricao": "Casts an aura of burning ash that explodes on direct impact. The aura splits into eight projectiles after one second without collision, in a forward spread angle.\" The user shoots a fast-moving projectile in the direction of the user's cursor's location that will create a large explosion upon impact, doing 300 damage to enemies within the explosion radius. After about 1 second of traveling, the pr",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Phoenix",
+  "golpe": "Blue Arson",
+  "descricao": "Summons a shadowy phoenix where clicked which disperses flames on the surrounding area. The fire will heal your entire party, but scorches & very shortly stuns opponents\" The user summons a phoenix at the cursor's location to engulf the area in blue flames. These flames last for about 10 seconds and can deal about 27 burn damage to opponents standing in them over time. Still, they can also heal th",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Phoenix",
+  "golpe": "Soul Plunge",
+  "descricao": "Calls in a dark Phoenix (similar to Blue Arson) that strikes the nearest enemy from above, inflicting hefty damage and a stun.\" The user elevates the nearest opponent into the air, stuns them, and then summons a phoenix to lower them, doing 275 damage. After a brief time has passed after the player performed the Spell, the user will be allowed to move. After being caught by the Spell for a moment ",
+  "tipo_wiki": "Contact",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Phoenix",
+  "golpe": "Holy Dash",
+  "descricao": "Instantaneously dash where you aim. Deals a mild blow to anyone in your path. A dash ending midair results in a pair of wings, allowing you to glide.\" The user dashes instantaneously into the cursor's position, doing 175 damage to enemies that were hit and creating a trail of flames on the ground that will deal 20 burn damage over time. If the user dashes while they're midair, they will gain black",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Plasma",
+  "golpe": "Plasma Missiles",
+  "descricao": "User fires missiles that follow the path of their mouse cursor, dealing medium damage and then burn damage\" The user shoots 9 (or about 17 if fully charged) plasma orbs that follow the user's cursor for a short period and explode upon impact, doing 15 damage per missile to enemies that were hit, along with applying a burn effect to them that starts dealing 30 burn damage over time, which then lowe",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Plasma",
+  "golpe": "Plasma Ray",
+  "descricao": "User fires quick firing rays of plasma that can potentially do high damage and burn damage\" The user fires about 30 rays of plasma that move instantaneously at the cursor's direction, dealing 11 damage per ray to enemies that were hit, as well as creating pink flames on solid surfaces that deal 20 burn damage over time. The rays have limited range, but this can be increased by charging the move. *",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Plasma",
+  "golpe": "Plasma Implosion",
+  "descricao": "Users' mouse cursor is used to create an implosion that deals low damage but has burn damage\" The user creates an implosion of plasma at the cursor's location, tripping and doing 140 damage to enemies that were hit, along with pulling them towards the center of its radius, and leaving behind pink flame that deals 20 burn damage over time. This Spell can deal a total of 220 damage. * Costs 350 Shar",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Plasma",
+  "golpe": "Plasma Orb",
+  "descricao": "User fires a small orb that explodes and transports them to the location of the explosion\" The user shoots a small orb of plasma at the user's cursor's location, which explodes if either a short period of time has passed or it makes contact with a solid object or an enemy, tripping and dealing 190 damage to enemies within the explosion radius, as well as slightly knocking them away, and teleportin",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Reaper",
+  "golpe": "Reaper's Wroth",
+  "descricao": "User creates a portal of energy which projects a fist that deals high damage.\" Summons a portal near the user that then shoots out a large black fist that lands on their cursor's location, creating an explosion upon landing that will trip enemies that are within its radius, along with dealing 330 damage to them. The fist can also be aimed into the air. The user cannot change the position of where ",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Reaper",
+  "golpe": "Reaper's Sword",
+  "descricao": "Users' mouse cursor controls swords of darkness that rain from above dealing medium damage.\" Sends down 20 dark swords from above that will land on the user's cursor's location, doing 21 damage per sword to enemies that were hit. When compared to other Select-type AoE Spells, this Spell has very short range. * Costs 300 Shards, consumes 400 Mana, and has a 9-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Reaper",
+  "golpe": "Reaper's Seal",
+  "descricao": "User commands dark energy to teleport to a given location ending with the slashing of reaper scythes.\" Turns the user into a purple mist and quickly moves them to their cursor's location, 3 spinning scythes will then appear at their destination upon arriving that will trip nearby enemies and deal 200 damage to them. * Costs 500 Shards, consumes 250 Mana, and has a 4-second cooldown",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Reaper",
+  "golpe": "Reaper's Lament",
+  "descricao": "User creates a dark crystal shield of energy which is then released with low damage blast and faster walk speed.\" Encases the user in a black crystal shield, making them take 80% less damage, before releasing them and giving them an insane temporary speed boost along with an effect that causes 10 explosions to surround the user, doing 30 damage per explosion to nearby enemies. * Costs 700 Shards, ",
+  "tipo_wiki": "Shielding",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sans",
+  "golpe": "Bone Throw",
+  "descricao": "User throws an explosive bone.\" * The user shoots a large fast moving spinning bone at their cursor's location, which blocks certain enemy projectiles, slides along surfaces, and explodes upon colliding with an enemy, doing 300 damage. ** Consumes 300 Mana, and has a 5-second cooldown.",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sans",
+  "golpe": "Bones Rain",
+  "descricao": "User pulls the darkness from above to rain down bones that deal medium damage.\" * The user summons an invisible \"turret\" above their cursor's location, which then fires 26 small bones at the user's cursor's current location that explode upon impact and deal 13 damage each. ** Consumes 300 Mana, and has a 7-second cooldown.",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sans",
+  "golpe": "Teleport",
+  "descricao": "User gets teleported to his desired location.\" * The user leaps to their cursor's location, creating cyan flames at their destination upon arriving that deal 70 burn damage over time. The user will be unable to use their other Spells for the duration of this [[Spells",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sans",
+  "golpe": "Universal Pull",
+  "descricao": "User strikes lighting that pulls the victim towards them at an incredible speed.\" * The user shoots a black bolt of lightning that moves instantaneously at their cursor's location, stunning and doing 150 damage to enemies that were hit, along with pulling them towards the user. The user is unable to use their other Spells while pulling in an enemy. ** Consumes 300 Mana, and has an 8-second cooldow",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Slime",
+  "golpe": "Sticky Barrage",
+  "descricao": "User fires multiple slime balls that create puddles of slime on impact, which can stick opponents to the ground.\" The user shoots 7 (10 if fully charged) blue slime balls in a random spread at once at the user's cursor's location that do 36 damage each. The slime balls are affected by gravity and spread out the further they travel. They also create slime puddles upon impact that will stick enemies",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Slime",
+  "golpe": "Splitting Slime",
+  "descricao": "User summons a blob of slime above an area, that then falls immediately and explodes. More blobs will arc from the explosion in random directions if an opponent was hit.\" The user drops a large blob of slime on the user's cursor's location that explodes upon landing. If the blob hits an enemy, it will stun them and deal 200 damage, along with spawning living slime blobs that will follow and attack",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Slime",
+  "golpe": "Slime Buddies",
+  "descricao": "User summons 3 immortal slimes that attack nearby players and can also be picked up by the user to heal themselves.\" The user summons 3 pink bouncing slimes on the user's cursor's location that can attach themselves to the user, healing 11 Health to over time to their summoner for each slime. The slimes will also chase nearby enemies and attach themselves to them, doing 21 damage over time, along ",
+  "tipo_wiki": "Healing",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Slime",
+  "golpe": "Absorbing Slime",
+  "descricao": "User summons a slime that absorbs all incoming projectiles into living slimes and slimy projectiles; it also sticks nearby opponents. The user forms a green slime shield around the user that will absorb enemy projectiles. When an enemy projectile has been absorbed, the shield will shoot a slimy projectile at the enemy's location that is affected by gravity, doing 36 damage and creating a sticky sl",
+  "tipo_wiki": "Shielding",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sound",
+  "golpe": "SONAR Quake",
+  "descricao": "User can charge a fast moving sonar pulse that will stun enemies, block their projectiles, and even heal you if a ring reaches back to you.\" Releases a red sound wave that surrounds the user and stuns nearby enemies that were hit by it, along with doing 30 damage (or 60 damage if fully charged) and applying burn damage that deals 16 damage over time. Enemies that are hit by the sound wave will als",
+  "tipo_wiki": "Shielding",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sound",
+  "golpe": "Howling Chain",
+  "descricao": "User casts a string of vibrations that the user controls the destination of after they are already in the air.\" Fires 6 chained projectiles into the air which then quickly move to the user's cursor's location, exploding upon impact and doing 55 damage per projectile to enemies within the explosion radius. The cooldown only starts when the projectiles either explode or reach their maximum range. * ",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sound",
+  "golpe": "Echoes",
+  "descricao": "User gets 3 options of blasts that either stun players with a shock, burn them with fire, or damage and move them around with the POW-star option.\" The user can charge the Spell to switch between 3 different types of blasts that deal a different amount of damage and apply a different effect: A red fireball, a cyan lightning bolt, or a yellow POW-Star. The damage they can deal and effects they can ",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Sound",
+  "golpe": "Shockwave Halo",
+  "descricao": "User debilitates and drains stamina from enemies within the sound waves, as long as the enemies are inside.\" Emits several sound waves from the user that will drain 11 Stamina from nearby enemies over time (draining 22 Stamina per second), as well as disabling their ability to use their [[Transportation Spells",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Space",
+  "golpe": "Asteroid Belt",
+  "descricao": "User pulls asteroids from space and launches them at opponents to deal medium damage.\" The user creates a ring of 8 (or 11 if fully charged) asteroids above the user's head and then flings them at their cursor's location as meteors, exploding upon impact and doing 48 damage per asteroid to enemies that were hit. * Consumes 300 Mana, and has a 7-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Space",
+  "golpe": "Black Hole Orb",
+  "descricao": "User fires a slow travelling orb that will pull players towards it and explode.\" The user shoots a slow moving black hole into the direction of the user's cursor's location that will pull nearby enemies towards it. If the black hole reaches its maximum range, collides with a solid object, or an enemy gets too close to it, it will explode and deal 280 damage (350 with max power). This Spell can be ",
+  "tipo_wiki": "Projectile",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Space",
+  "golpe": "Comet Crash",
+  "descricao": "User turns into a small star, travels a short distance, and finally explodes dealing low damage and blinding nearby players.\" The user turns into a bright comet (or a star, as mentioned by the description), rises into the air, and then crashes to their cursor's location in an arcing trajectory very rapidly, creating an explosion upon impact that blind enemies that were hit, along with doing 180 da",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Space",
+  "golpe": "Neutron Punch",
+  "descricao": "User grabs their opponent with a white star hand and deals a high damage and knockback punch.\" The user grabs the nearest enemy within a very small range, before punching them with their right fist, which turns into a white star (presumably a neutron star) beforehand, dealing 350 damage (438 with max power) and knocking back the enemy a far distance with high power. This Spell has the shortest ran",
+  "tipo_wiki": "Contact",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Solar",
+  "golpe": "Double Ray",
+  "descricao": "Drown your enemies in flames with a rapid burning beam and follow up with a second explosive ray, leaving them to burn.\" The user charges two large beams in the direction they are facing, with the first beam lining up and locking players, and the second launching the enemies back while delivering moderate burn damage. Combined, the two beams deal 87 damage twice and 167 damage, as well as 101 burn",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Solar",
+  "golpe": "Dying Star",
+  "descricao": "Form a burning sun that fires several condensed beams, followed by its own destruction.\" The user summons a massive glowing sphere, akin to a star above them, which fires seven beams of energy towards the cursor, dealing low damage to enemies that are hit. Each player is also surrounded by an unseen sphere which causes the beams to automatically latch onto the player if they are inside the radius ",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Solar",
+  "golpe": "Sun's Iris",
+  "descricao": "Create a small sun above you that constantly damages people nearby and blinds those who look at it.\" The user summons a tiny star above their heads, which follows them for 15 seconds. This star inflicts serious burn damage to surrounding players and their screens become red. It’ll cover more of their screens the closer they are. The biggest disadvantage of this spell is that it damages the user. *",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Solar",
+  "golpe": "Sun's Embrace",
+  "descricao": "Harness the power of the sun to increase your passive mana, health, and stamina regen. However, with a cost.\" The user begins accumulating energy from the sun, and after they have finished charging, an explosion forms, delivering moderate damage to themselves but enhancing health, mana, and stamina restoration. The effect duration varies depending on the charge time, but it remains active for arou",
+  "tipo_wiki": "Healing",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spectrum",
+  "golpe": "Holobeam",
+  "descricao": "User creates a rainbow spiral beam that can be controlled by their mouse cursor to deliver several blasts of low damage.\" The user locks in place and shoots a large white beam surrounded by smaller different colored beams at the cursor's direction, creating a lingering explosion upon impact that will deal an initial 150 damage and 20 damage over time, doing 350 damage in total. The beams can be co",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spectrum",
+  "golpe": "Rainbow Shockwave",
+  "descricao": "User thrusts forward in the location of the mouse cursor and deals low damage.\" The user launches through rainbow rings into the cursor's direction, doing 80 damage to enemies that were in their way. * It costs 400 Shards, consumes 200 Mana, and has a 3-second cooldown",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spectrum",
+  "golpe": "Rainbowifier Maximizer",
+  "descricao": "User fires different coloured bullets that each deliver their own unique effect and damage.\" The user shoots 30 different colored projectiles at the cursor's direction that spread out the further they travel, exploding upon impact and applying effects to enemies that were hit. The colors of the bullets are red, orange, yellow, green, cyan, blue, and purple. The Spell shoots 4 bullets of each color",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spectrum",
+  "golpe": "Gamma Surge",
+  "descricao": "User creates a fast spiral effect using the mouse cursor that deals high damage in a small area.\" The user shoots white spirals and a large beam on the cursor's direction, the beam creates a large explosion upon landing that will deal 250 damage to enemies that were hit. This AoE Spell has slightly more range than other AoE Spells. * It costs 800 Shards, consumes 350 Mana, and has an 8-second cool",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spirit",
+  "golpe": "Vigor Gyration",
+  "descricao": "User spins spirit projectiles around their head before releasing them towards their mouse cursor to deal medium damage.\" Shoots 6 (or 11 if fully charged) white projectiles at the user's cursor's location, each one doing 43 damage. * Consumes 200 Mana, and has a 3-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spirit",
+  "golpe": "Vitality Abolishment",
+  "descricao": "User releases energy to create a high power blast that deal(s) high damage and electrocute nearby players.\" Shoots a large white blast at the user's cursor's location, exploding upon impact and doing 250 damage to enemies within the explosion radius. If an enemy is hit by the blast, and there's another enemy standing near them who is not within the explosion's radius, that enemy will be electrocut",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spirit",
+  "golpe": "Essence Relegation",
+  "descricao": "Players are pulled towards the caster and then tossed away as a high damage explosion hits them.\" Locks the user in place and then pulls in nearby enemies, stunning them, turning them white and transparent, and then knocks them away, doing 250 damage. The user will be unable to use their other Spells during the duration of this Spell if an enemy has been caught. * Costs 350 Shards, consumes 300 Ma",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Spirit",
+  "golpe": "Spectral Embodiment",
+  "descricao": "User transforms completely invisible for a few seconds.\" The user turns invisible and gains a speed boost, and can use their other Spells while in this state, allowing them to sneak up on enemies without being seen. The effects last for about 6 seconds. If an enemy is close enough to the user when the Spell's effects wear off, they'll take 35 damage and be unable to move for a short time period. *",
+  "tipo_wiki": "Body Transformation",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Storm",
+  "golpe": "Lightning Bolt",
+  "descricao": "User strikes lightning in a medium damage but hard to dodge blast.\" The user shoots a orb or zig-zagging stream of lightning that moves instantaneously at the cursor's direction, dealing 193 damage (or 210 damage if fully charged) to anyone within the explosion radius, along with briefly tripping them. The Spell has short range, but this (along with its damage) can be increased by charging it. * C",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Storm",
+  "golpe": "Lightning Flash",
+  "descricao": "User quickly teleports to get closer or further from their target.\" The user quickly teleports into the cursor's direction in a flash of electricity. This Spell can't damage enemies. * Costs 200 Shards, consumes 175 Mana, and has a 4-second cooldown",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Storm",
+  "golpe": "Lightning Dispersion",
+  "descricao": "User creates lightning from their body and strike nearby targets while delivering a medium amount of damage and a stun.\" The user summons a burst and whirlwind of electricity around them, dealing high damage to nearby enemies along with stunning them. The start of the Spell deals 100 damage, and then deals 50 damage over time for the duration of the Spell, totaling up to 300 damage. * Costs 250 Sh",
+  "tipo_wiki": "AoE",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Storm",
+  "golpe": "Lightning Barrage",
+  "descricao": "User creates a line formation of lightning strikes which stun and deal medium damage.\" The user gets locked in place and shoots a line of 5 (or 10 if fully charged) lightning bolts into the cursor's direction, dealing 125 damage per bolt to enemies that were hit. The Spell can be charged to increase the number of bolts that are shot, increasing its range. Despite what the in-game description says,",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Time",
+  "golpe": "Warp Bombs",
+  "descricao": "User rapidly fires time bombs that will detonate after 10 seconds or when they press their 'E' key\" The user shoots 12 white time bombs at the user's cursor's location that will stick to enemies and solid objects. The bombs will explode if either 10 seconds have passed or the user presses the \"E\" key on their keyboard (or the \"E\" button above the \"Create Party\" button on mobile devices). Each bomb",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Time",
+  "golpe": "Temporal Trap",
+  "descricao": "User entraps a nearby enemy in an hourglass and deals high damage\" The user traps the nearest enemy in a giant hourglass, dealing 250 damage upon release, both the caster and the opponent’s spells will be disabled for the duration of the spell. Though, unlike any other Contact Spells, the user can freely move around while this Spell is active. * Costs 300 Shards, consumes 300 Mana, and has a 10-se",
+  "tipo_wiki": "Contact",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Time",
+  "golpe": "Chronostasis",
+  "descricao": "User creates a spot in time that can be teleported back to after a second click.\" The user creates a spectral copy that they can teleport back to after using the Spell again. The copy will disappear after 30 seconds have passed the spell has no limit to how far you can travel. And using the Spell again will create a new copy. After death, the copy vanishes. * Costs 500 Shards, consumes 200 Mana, a",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Time",
+  "golpe": "Genesis Ray",
+  "descricao": "User creates a blast-like explosion that deals low damage initially but will do more if the opponent attempts to escape the blast radius.\" The user shoots a large light-green beam at the cursor's location. If the beam hits a solid object or it reaches its maximum range, it will create a dome that will do 50 damage to enemies that are inside it when it spawns. If an enemy walks into or out of the d",
+  "tipo_wiki": "AoE",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Void",
+  "golpe": "Shadow Sneak",
+  "descricao": "User teleports using their mouse cursor and will deal a small amount of damage if their opponent is in their destination.\" The user quickly teleports the user to their cursor's location, creating a small explosion at their destination upon teleporting that will deal 150 damage to nearby enemies. * Consumes 200 Mana, and has a 6-second cooldown",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Void",
+  "golpe": "Void Bomb",
+  "descricao": "User creates a quick moving blast that deals medium damage and blinds players.\" The user shoots a large black ball of energy engulfed in black particles at the cursor's location, creating a large explosion upon impact that will deal 300 damage to enemies that were hit, along with blinding them. * Costs 750 Shards, consumes 350 Mana, and has a 9-second cooldown",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Void",
+  "golpe": "Oblivion",
+  "descricao": "User puts nearby opponents through oblivion and brings them back at a new location to deal medium damage.\" The user teleports nearby enemies to the user's cursor's location along with dealing 250 damage to them. Attempting to teleport enemies to a spot that is far enough from the user will not cast the Spell. * Costs 1000 Shards, consumes 350 Mana, and has an 8-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Void",
+  "golpe": "Void Lightning",
+  "descricao": "User traps a nearby opponent in a quick firing lightning barrage.\" The user grabs the nearest enemy, doing 50 damage, lifts them into the air, and then strikes them with 20 black lightning bolts that deal 15 damage each, doing about 300 damage overall. There's a glitch that causes some of the lightning bolts to be unable to deal damage. * Costs 1250 Shards, consumes 300 Mana, and has a 10-second c",
+  "tipo_wiki": "Contact",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Water",
+  "golpe": "Water Beam",
+  "descricao": "User fires a fast moving water beam that deals a high amount of damage and issues a brief stun.\" The user shoots a thin beam of water at the cursor's direction, which explodes upon impact, tripping nearby enemies and doing 259 damage (or 300 damage if fully charged) to them. Charging the Spell will increase the beam's damage, speed, and traveling distance. * Consumes 250 Mana, and has a 4-second c",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Water",
+  "golpe": "Water Stream",
+  "descricao": "User fires 10-20 water bullets that each deal a low amount of damage.\" The user fires 10 (or 20 if fully charged) water bullets at the cursor's direction that explode upon impact, doing 25 damage per bullet to nearby enemies. * Costs 75 Shards, consumes 250 Mana, and has a 6-second cooldown",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Water",
+  "golpe": "Water Tornado",
+  "descricao": "User creates a water tornado from the ground which absorbs all players in its range to deal a medium amount of damage.\" Creates a water tornado near the user, which pulls in nearby enemies, raises them into the air, and deals 31 damage to them over time, doing up to approximately 248 damage in total. The tornado lasts for about 3 seconds, and will instantly be created if the user is high enough ab",
+  "tipo_wiki": "AoE",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Water",
+  "golpe": "Water Tumble",
+  "descricao": "User spawns a puddle of water that can be used to deal amounts of damage or to flee a battle.\" Summons a puddle of water that carries the user and moves them into the direction of where they clicked, which can travel a long distance, deal 300 damage to enemies that were hit by it, and also carry them with the user. The user will be stuck to the puddle for about a second after casting the Spell, bu",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Wind",
+  "golpe": "Wind Cannon",
+  "descricao": "User creates a spiral of wind that is short range but issues high damage.\" The user shoots a short-ranged spiral of wind into the direction of the user's cursor's location, which can go through solid objects, block certain projectiles, and knock away enemies and deal 250 damage to them. * Consumes 250 Mana, and has a 5-second cooldown",
+  "tipo_wiki": "Projectile",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Wind",
+  "golpe": "Wind Tornadoes",
+  "descricao": "User shoots an increasing amount of tornadoes that each deal low damage.\" The user shoots 3 waves of tornadoes (a total of 6 tornadoes) into the cursor's direction, which spread out from each other the further they travel, go through solid objects, block certain projectiles, and deal 100 damage per tornado to enemies that were hit, along with tripping them and knocking them around. The first wave ",
+  "tipo_wiki": "Multi Projectile",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Wind",
+  "golpe": "Wind Ascend",
+  "descricao": "'User creates an area of wind that damages opponents and launches themselves into the air.\" The user blasts air around them and launches them high into the sky, stunning and doing 250 damage to nearby enemies, along with slightly knocking them away. * Costs 150 Shards, consumes 350 Mana, and has a 6-second cooldown",
+  "tipo_wiki": "AoE",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-battlegrounds",
+  "elemento": "Wind",
+  "golpe": "Spiral Spin",
+  "descricao": "User surrounds them self inside of a blast of air that deals medium damage and is controlled by the cursor.\" The user surrounds themselves with a spiral of air and quickly dashes into the cursor's direction, along with slowing their fall. The user can control the direction they're moving in by using their cursor. Hitting an enemy with this Spell will cause a small explosion, tripping and doing 250",
+  "tipo_wiki": "Transportation",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Changelogs",
+  "golpe": "Hydra's Tri",
+  "descricao": "blast attack now starts off with 3 waves instead of 2",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Arc of the Elements",
+  "golpe": "Pseudoform",
+  "descricao": "Uses a random non-permanent powerful cloak or form. (Gives 25 exp on use, cooldown 2 seconds)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Arc of the Elements",
+  "golpe": "Fusion of the Elements",
+  "descricao": "The user casts an extremely powerful large beam that deals massive damage multiple times. Has short-medium range. (Gives 50 exp on use, cooldown 15 seconds)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Arc of the Elements",
+  "golpe": "Multielement Cast",
+  "descricao": "The user casts a random powerful move from a random element that is able to be charged that doubles the experience of the move. (Can give 75 exp on the low end and 150 exp on the high end, cool down 5-7 seconds)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Chaos",
+  "golpe": "Havoc",
+  "descricao": "Explodes at the cursor to do heavy damage and knockback. (gains 25 exp on use)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Chaos",
+  "golpe": "Mayhem",
+  "descricao": "Launches the nearest enemy into the air and damages them heavily. Marks them as a target. (gains 50 exp on use)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Chaos",
+  "golpe": "Command",
+  "descricao": "Brings all marked enemies in front of you. (gains 50 exp on use)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Chaos",
+  "golpe": "Confrontation",
+  "descricao": "Dashes to a random marked enemy. Gains 100% of damage done with chaos attacks as HP for 3 seconds. (gains 50 exp on use)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Chaos",
+  "golpe": "Upheaval",
+  "descricao": "Detonates the user to fling them in a random direction. Enemies within range will take extreme damage and will be pushed. (gains 25 exp on use)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Blood",
+  "golpe": "Bloodshot",
+  "descricao": "Uses health as a cost to fire a damaging ball of blood. (Gives 25 exp on use.)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Blood",
+  "golpe": "Bloodstream",
+  "descricao": "Creates numerous blood orbs that explode on contact using the user's health. (Gives 25 exp on use.)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Blood",
+  "golpe": "Siphon",
+  "descricao": "Uses health as a cost to siphon the blood out of enemies health. (Gives 25 exp on use.)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Blood",
+  "golpe": "Crimson Body",
+  "descricao": "Uses health to gain a significant speed increase. (Gives 25 exp on use.)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Blood",
+  "golpe": "Replenishing Release",
+  "descricao": "While charging, the user uses health to damage enemies around them and heals for some of the damage. The user then damages more. (Gives 50 exp on use.)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Destruction",
+  "golpe": "Destruction has 3 chromas available",
+  "descricao": "White, Green and Purple.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Fire",
+  "golpe": "Flaming Pillars",
+  "descricao": "A series of damaging flames toward the cursor. (Gives 50 exp on use.) (5 Seconds Cooldown)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Fire",
+  "golpe": "Inferno Barrage",
+  "descricao": "Numerous explosive shots that travel to your cursor. (Gives 50 exp on use.) (10 Seconds Cooldown)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Fire",
+  "golpe": "Blazing Fist",
+  "descricao": "Launches the user to the cursor. (Gives 50 exp on use.) (5 Seconds Cooldown)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Fire",
+  "golpe": "Flame Eruption",
+  "descricao": "Summons pillars continuously and creates one last large explosion. (Gives 50 exp on use.) (15 Seconds Cooldown)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Explosion",
+  "golpe": "Explosive Blast",
+  "descricao": "Creates an explosion around the user that knocks back enemies and damages them. Gains 50 exp on use. Has a 2 second cooldown.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Explosion",
+  "golpe": "Incendiary Burst",
+  "descricao": "Randomly detonates around the user. Gains 50 exp on use. Has a 4 second cooldown.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Explosion",
+  "golpe": "Remote Detonation",
+  "descricao": "Places down an explosive charge that detonates on the second cast. Gains 50 exp per cast. Has a 1 second cooldown before you can detonate, and a 10 second cooldown after the explosive charge explodes.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Explosion",
+  "golpe": "Eruptive Dash",
+  "descricao": "Accelerates the user towards the cursor, and explodes once an object is hit, or after 1 second. Gains 50 exp on use. Has a 5 second cooldown.",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Illusion",
+  "golpe": "Hallucination Trick",
+  "descricao": "Makes a Clone that walk in the opposite direction. The user is invisible while the clone is walking. Then it makes a small explosion. (Gives 50 exp per use.)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Illusion",
+  "golpe": "Illusion of Choice",
+  "descricao": "Creates a clone that stays in a position, after a few seconds it explodes by a 50-150 stud radius. 1/2 chance to switch places with the clone. This results in high damage. (Gives 50 exp per use.)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Illusion",
+  "golpe": "Bullet Catch",
+  "descricao": "Shoots a pink projectile in the sky, when it gets by a user or enemy, it makes continuous pink lightning bouncing of each other and finally hits the enemy.",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Illusion",
+  "golpe": "Reversal Trick",
+  "descricao": "Creates a magical pillar that slows down the speed of an enemy, sets a trap and when someone steps in it, the magical pillar comes back. (Gives 50 exp per use.)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Illusion",
+  "golpe": "Quick Change",
+  "descricao": "Switches the health percentage and position of a nearby enemy. (Gives 50 exp per use.)",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Mechanization",
+  "golpe": "Mechanical Claw Slicer",
+  "descricao": "it farts the persons screen that kills them on contact (Gives 50 exp on use.)",
+  "forma": "corte_lamina_espada"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Mechanization",
+  "golpe": "Piercing Shots",
+  "descricao": "Numerous lasers that explode and make a big ball that stuns the player on contact. (Gives 50 exp on use.)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Mechanization",
+  "golpe": "Electromagnetic Pull",
+  "descricao": "A large radius that brings enemies into the middle. (Gives 50 exp on use.)",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Mechanization",
+  "golpe": "Electromagnetic Release",
+  "descricao": "A large explosion that deals incredible damage. (Gives 250 exp on use.)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Mechanization",
+  "golpe": "Rocket Boost",
+  "descricao": "A damaging flight. (Gives 50 exp on use.) If Electromagnetic Pull is being used while flying, the flames will change color and you will fly faster.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Light",
+  "golpe": "Light Bomb",
+  "descricao": "A large bright projectile that explodes on contact. (Gains 25 exp on use.)",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Light",
+  "golpe": "Light Bombardment",
+  "descricao": "Creates magic circles which summon numerous small light bombs (Gains 25 exp on use)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Light",
+  "golpe": "Bright Cloak",
+  "descricao": "Covers the user with bright light, increasing speed. (Gains 25 exp on use)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Light",
+  "golpe": "Light Bringer",
+  "descricao": "While charging, the user will constantly damage enemies in range. After casting, damages enemies in range; both are increased by how many times people were hit during the charge period. (Gains 50 exp on use)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lunar",
+  "golpe": "Moonlight",
+  "descricao": "Calls down moonlight projectiles from the sky that explode in close proximity at enemies. (gains 100 exp on use)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lunar",
+  "golpe": "Midnight Warp",
+  "descricao": "A short teleport toward the cursor. (gains 50 exp per warp (max 4))",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lunar",
+  "golpe": "Lunar Drop",
+  "descricao": "Creates a crescent moon above the cursor that drops and stuns enemies around it. (gains 25 exp on use)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lunar",
+  "golpe": "Lunar Aura",
+  "descricao": "Increases the user's speed and jump power, doubles Lunar Drop's size. (gains 100 exp on aura activating)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lunar",
+  "golpe": "Midnight Beam",
+  "descricao": "Shoots a beam toward the cursor and pushes and stuns enemies it hits. (gains 100 exp on use)",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lunar",
+  "golpe": "Lunar Force",
+  "descricao": "Pulls enemies in a large range toward the user before exploding.",
+  "forma": "buraco_negro_zona_gravidade"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lava",
+  "golpe": "Obsidian Case",
+  "descricao": "Covers the user in molten obsidian, making them invincible for a short time. Hold down to use (Gives 150 exp on use.)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lava",
+  "golpe": "Eruption",
+  "descricao": "Damages enemies around the user and flings them away. Chargeable (Gives 50 exp on use.)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lava",
+  "golpe": "Volcanic Pillars",
+  "descricao": "Creates numerous angled pillars toward the cursor that do high damage. (Gives 50 exp on use.)",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lava",
+  "golpe": "Infernal Lift",
+  "descricao": "A temporary damaging flight toward the cursor. (Gives 100 exp on use.)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Lava",
+  "golpe": "Ring of Fire",
+  "descricao": "Creates numerous volcanic areas that damage enemies around them. (Gives 50 exp on use.)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Metal",
+  "golpe": "Metal Fist",
+  "descricao": "The user dashes to the cursor and damages anyone in range. (Gives 50 exp on use.)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Metal",
+  "golpe": "Metal Shard Volley",
+  "descricao": "Creates many shards that explode on contact. (Gives 50 exp on use.)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Metal",
+  "golpe": "Metal Spike Uproar",
+  "descricao": "Damages enemies around the user using metal spikes (Gives 100 exp on use.)",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Metal",
+  "golpe": "Metal Spike Slam",
+  "descricao": "Damages enemies at the cursor after a delay. This attack has a limited range. (Gives 100 exp on use.)",
+  "forma": "espinho_estaca_lanca"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Nova",
+  "golpe": "Nova Blade",
+  "descricao": "Launches user towards the cursor, damaging nearby enemies. Gains 25 exp on use.",
+  "forma": "corte_lamina_espada"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Nova",
+  "golpe": "Bright Star",
+  "descricao": "An explosion at the mother. Gains 25 exp on use.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Nova",
+  "golpe": "Nova Bombs",
+  "descricao": "Multiple explosion shots that fly towards the cursor. Gains 25 exp on use.",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Nova",
+  "golpe": "Nova Beam",
+  "descricao": "A beam that shoots towards the cursor. Lasts longer on hold. Gains 25 exp on use.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Poison",
+  "golpe": "Corrosive Path",
+  "descricao": "A projectile that, upon hitting an enemy, also damages a nearby enemy. (gains 25 exp on use)",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Poison",
+  "golpe": "Plague",
+  "descricao": "Summons several clouds of poison around the user that damages over time. (gains 25 exp on use)",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Poison",
+  "golpe": "Poisonous Breath",
+  "descricao": "A large cloud of poison that damages over time. (gains 50 exp on use)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Poison",
+  "golpe": "Poison Aura",
+  "descricao": "Slightly increases poison damage and speed, while damaging nearby enemies over time. (gains 100 exp on use)",
+  "forma": "nuvem_zona_dano_continuo"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Prism",
+  "golpe": "Red Crystal",
+  "descricao": "Summon a red crystal above your cursor, damaging enemies beneath it. When activated, shoots a red beam at a nearby enemy. The beam increases damage if it is hit many times in a row.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Prism",
+  "golpe": "Yellow Crystal",
+  "descricao": "Summon a yellow crystal above your cursor, damaging enemies beneath it. When activated, shoots a beam beneath the crystal.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Prism",
+  "golpe": "Blue Crystal",
+  "descricao": "Summon a blue crystal above your cursor, damaging enemies beneath it. When activated, explodes after a delay, freezing nearby enemies for 1 second.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Prism",
+  "golpe": "Violet Crystal",
+  "descricao": "Heals the user. When held, grants damage resist then heals.",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Prism",
+  "golpe": "Chromatic Crystal",
+  "descricao": "Fires a white and when fully charge is rainbow beam that deal damage to enemy hit. When aimed at a crystal, it activates the crystal then reflects the beam to another nearby crystal. When two crystals reflect the beam to eachother, it creates a new color.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Prism",
+  "golpe": "White Crystal",
+  "descricao": "Summon a white crystal above the user than increases speed and jump power. Shoots a beam at the nearest enemy.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Sound",
+  "golpe": "Amplify",
+  "descricao": "Amplifies the uesr's scream to damage and stun enemies in the area. It has a charging effect. (Gives 100 exp on use.)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Sound",
+  "golpe": "Snap Augmentation",
+  "descricao": "Amplifies the user's snap to stun enemies around them. (Gives 100 exp on use.)",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Sound",
+  "golpe": "Sound Crush",
+  "descricao": "Vibrates the ground with sound to damage enemies in a large range toward the cursor. (Gives 100 exp on use.)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Sound",
+  "golpe": "Sound Barrier",
+  "descricao": "Vibrates the air and reflects projectiles in an area. Damages and trips enemies.",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Sound",
+  "golpe": "Sound Cloak",
+  "descricao": "Increases the users speed and damages enemies around the user. (Gives 25 exp on use.)",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "Temporal State",
+  "descricao": "Present - Gains nothing",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "Temporal State",
+  "descricao": "Past - Gains a large amount of speed and jump boost.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "Temporal State",
+  "descricao": "Future - Gains 30% damage reduction and double natural health regeneration, and a little bit of speed",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Present - A delayed explosion that damages and silences enemies for 3 seconds",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Past - Sends 5 projectiles at the cursor that resets the move's cooldown if something is hit",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Future - Summons a pillar at the cursor that damages and slows enemies while they're inside",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Present - After this move is used, the next attack skill will be the only skill the user can activate for 5 seconds, but said selected skill will have a 1 second cooldown.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Past - For 8 seconds, the user gains a huge speed and jump boost.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Future - Adds Overclock buff to the user for 20 seconds- increasing speed and giving a shield every 5 seconds. The max amount of shield health equals to your max health.",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Present - the user protects their present self, gaining 3 seconds of invulnerability. Afterward, the invincibility fades over 1 second. You can't move or cast spells while activated.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Past - the user creates a Timeline clone on the position the player is in. Activating this skill again will warp the player back in time to whatever position the Timeline clone was in- regaining the HP and mana from that time",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Time",
+  "golpe": "While in Temporal State",
+  "descricao": "Future - the user casts an extremely delayed AOE at the cursor that materializes enemies' futures. If the user is buffed by Overclock, this attack instantly kills (Only people on your same level or below).",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Wind",
+  "golpe": "Wind Hop",
+  "descricao": "Creates a large gust of wind, launching the user in the air and damaging nearby enemies. Gains 25 exp on use.",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Wind",
+  "golpe": "Tornado",
+  "descricao": "Summons a small tornado at the cursor that drags enemies in and damages them over time. Gains 100 exp on use.",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Wind",
+  "golpe": "Hurricane",
+  "descricao": "When charging, damages enemies and trips them. After casting, flings enemies and damages them. Gains 25 exp on use.",
+  "forma": "tornado_redemoinho"
+ },
+ {
+  "jogo": "elemental-grind-game",
+  "elemento": "Wind",
+  "golpe": "Wind current",
+  "descricao": "Bounces the user up and increases their speed for a short time. Wind damage is slightly increased. Gains 25 exp on use.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-magic-arena",
+  "elemento": "Fire",
+  "golpe": "Fire Greatsword",
+  "descricao": "The user wields a crimson-red blade with a dragon-like design, engulfed in flames. The sword grants the user multiple offensive abilities.",
+  "damage": "'''None'''",
+  "cooldown": "'''None'''",
+  "forma": "chuva_barragem_multiplos"
+ },
+ {
+  "jogo": "elemental-magic-arena",
+  "elemento": "Fire",
+  "golpe": "Basic Attack",
+  "descricao": "A simple horizontal slash where the user spins their body 360 degrees.",
+  "damage": "'''37'''",
+  "cooldown": "'''1.5 seconds'''",
+  "forma": "corte_lamina_espada"
+ },
+ {
+  "jogo": "elemental-magic-arena",
+  "elemento": "Fire",
+  "golpe": "Flame Uppercut",
+  "descricao": "The user twirls 360 degrees, engulfing their body in flames, then dashes forward, sending anyone caught in their path into the air. The user immediately follows up by slamming the opponent into the ground with their sword.",
+  "damage": "'''23'''",
+  "cooldown": "'''30 seconds'''",
+  "properties": "'''I-Frames'''",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "elemental-magic-arena",
+  "elemento": "Fire",
+  "golpe": "Ultimate Flame",
+  "descricao": "The user holds their sword in their right hand as the essence of flame begins to surround them, accompanied by a sigil. They then join both hands on the sword, raise it above their head, and slam it into the ground, causing a massive explosion of fire.",
+  "damage": "'''33'''",
+  "cooldown": "'''65 seconds'''",
+  "properties": "'''I-Frames'''",
+  "forma": "corte_lamina_espada"
+ },
+ {
+  "jogo": "elemental-magic-arena",
+  "elemento": "Fire",
+  "golpe": "Fire Ball",
+  "descricao": "The user's right arm becomes engulfed in flames before sending out a compressed ball of fire.",
+  "damage": "'''27'''",
+  "cooldown": "'''5 seconds'''",
+  "properties": "'''Air Variant: Travels downward instead of forward. (Simply jump & use the ability for it to work)'''",
+  "forma": "outro"
+ },
+ {
+  "jogo": "elemental-magic-arena",
+  "elemento": "Fire",
+  "golpe": "Fire Pillar",
+  "descricao": "Both of the user's arms become engulfed in flames as they compress the surrounding heat, causing combustion and producing a pillar of fire.",
+  "damage": "'''31'''",
+  "cooldown": "'''4 seconds'''",
+  "properties": "'''I-Frames; Initial Damage: 23; Burn Damage: 2 per tick (4 ticks).'''",
+  "forma": "pilar_coluna"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Blood Magic",
+  "golpe": "Altered",
+  "descricao": "Soul This magic is more offensive than Blood Magic, and has a nullifying move, but it has a little less range and less recovery options.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Blood Magic",
+  "golpe": "Blood Magic is designed to be a more user",
+  "descricao": "friendly version of Healer.",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Brawler",
+  "golpe": "Altered",
+  "descricao": "Armed Beast. This magic works similarly to Brawler, but it uses guns, leading to higher range and less mobility.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Acid",
+  "golpe": "Altered",
+  "descricao": "Radiation This magic fits in more damage, range, nullification, and slip at the cost of much lower mobility and no tick.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Chaos Theory",
+  "golpe": "Altered",
+  "descricao": "Armed Beast This magic has more range, attack speed and damage than Chaos Theory, at the cost of slightly lower mobility and less defense.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Corrosion",
+  "golpe": "Altered",
+  "descricao": "Radiation This magic suffers from less attack speed, defense, and mobility than Corrosion, but it has much larger range and hits like a small island (much higher damage).",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Dark Particle",
+  "golpe": "Altered",
+  "descricao": "Laser This magic deals slightly less damage and less defense than Dark Particle, but it has more mobility and has larger attacks.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Earth",
+  "golpe": "Altered",
+  "descricao": "Metal This magic has a higher attack speed, and more mobility than Earth, but less defense, a little less range, and way less damage than Earth.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Earth",
+  "golpe": "Earth users are half",
+  "descricao": "jokingly known for having the best crit luck in War Mode, particularly with Volatile Shield.",
+  "forma": "parede_barreira"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Healer",
+  "golpe": "Altered",
+  "descricao": "Soul. This Magic works similarly to Healer, but with less support than Healer. This magic is more for offense, not for support.",
+  "forma": "buff_cura_transformacao"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Fire",
+  "golpe": "Altered",
+  "descricao": "Explosion. This magic is similar to Fire, but it has much larger aoe and range. Despite the lower damage output, this is a fun magic!",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Geo Hunter",
+  "golpe": "Altered",
+  "descricao": "Metal This magic has more range and faster attack speed and mobility than Geo Hunter, but has much less defense and less damage than Geo Hunter.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Lightning",
+  "golpe": "Altered",
+  "descricao": "Sound This magic has much higher defense at the cost of lower damage and mobility.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Plasma",
+  "golpe": "Altered",
+  "descricao": "Laser. This magic has very high mobility and deals group damage, but lacks individual damage and defense.",
+  "forma": "raio_laser_feixe"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Pyro Master",
+  "golpe": "Altered",
+  "descricao": "Explosion This magic also hits softer than Pyro Master, but has slightly larger AoE than Pyro Master, along with more range and defense.",
+  "forma": "explosao_em_area"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Super Bolt",
+  "golpe": "Altered",
+  "descricao": "Sound This magic has less damage and mobility than Super Bolt, but has much better control options, higher defense, and a similar attack speed.",
+  "forma": "dash_teleporte_movimento"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Super Bolt",
+  "golpe": "Super Bolt is a real lightning",
+  "descricao": "type phenomena.",
+  "forma": "projetil_unico"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Tidal",
+  "golpe": "Altered",
+  "descricao": "Wind This magic has more mobility than Tidal, at the cost of less defense and damage.",
+  "forma": "outro"
+ },
+ {
+  "jogo": "sorcerer-fighting-simulator",
+  "elemento": "Water",
+  "golpe": "Altered",
+  "descricao": "Wind This magic has an abundance of mobility and deals more damage, but with much less defense.",
+  "forma": "outro"
+ }
+]
