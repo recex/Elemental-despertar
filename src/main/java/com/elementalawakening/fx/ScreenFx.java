@@ -35,6 +35,11 @@ public final class ScreenFx {
         send(level, pos, radius, ClientFx.ZOOM, ticks, strength, 0, true);
     }
 
+    /** Onda de choque em tela cheia (shader GLSL), na cor do elemento. */
+    public static void shockwave(ServerLevel level, Vec3 pos, double radius, int ticks, float strength, int rgb) {
+        send(level, pos, radius, ClientFx.SHOCKWAVE, ticks, strength, rgb, true);
+    }
+
     public static void bars(ServerLevel level, Vec3 pos, double radius, int ticks) {
         send(level, pos, radius, ClientFx.BARS, ticks, 1.0F, 0, false);
     }

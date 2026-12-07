@@ -114,6 +114,49 @@ Barra de carga do Max cast no centro da tela.
 Os 30 elementos novos anteriores ganharam 2 golpes extras (teclas B e N): um utilitario e um supremo.
 Total agora: 50 elementos.
 
+## Shaders GLSL e efeitos
+
+Os circulos magicos, as esferas/pilares/feixes e as habilidades grandes usam shaders GLSL proprios
+(`assets/elementalawakening/shaders`):
+
+| Shader | Onde aparece | O que faz |
+| --- | --- | --- |
+| `core/magic_circle` | todos os circulos magicos (as 3 camadas no chao e o holograma em pe) | aneis de energia que fluem para fora, raios girando, plasma turbulento, runas com pulso de brilho e aberracao cromatica na borda |
+| `core/energy_fx` | esferas, pilares, feixes e aneis brilhantes (FxEntity, partes nao solidas) | plasma 3D animado, veios de energia, brilho de borda e nucleo que vai ao branco |
+| `post/shockwave` | golpes com circulo >= 5 blocos | onda de choque em tela cheia: refracao, aberracao cromatica, clarao na cor do elemento e vinheta |
+
+Se um shader nao carregar (placa de video sem suporte, erro de GLSL), o mod volta sozinho ao visual antigo
+e registra o motivo no log; a onda de choque se desliga e o jogo continua. Procure por `Falha ao carregar o shader`
+ou `Onda de choque desativada` em `logs/latest.log`.
+
+## Sem PvP
+
+As habilidades **nao machucam outros jogadores** por padrao (mobs e outras criaturas continuam levando dano).
+Para religar, edite `config/elementalawakening-common.toml`:
+
+```toml
+[combat]
+allowPvp = true
+```
+
+A regra e uma so (`AbilityUtil.canTarget`) e vale para todas as buscas de alvo e para o contra-ataque do Temporal Shift.
+O dano normal entre jogadores (espada, arco) continua sendo controlado pelo `pvp` do `server.properties`.
+
+## Testes
+
+`gradle test` roda a suite (JUnit 5): a regra de PvP, uma checagem estrutural que falha se alguma habilidade voltar a
+filtrar alvos por conta propria, e a consistencia dos shaders (arquivos referenciados, atributos do vertex format,
+varyings entre vertex e fragment).
+
+## O que NAO foi testado no jogo
+
+Nada deste mod foi executado dentro do Minecraft. Foi compilado e testado por regra/estrutura, e os shaders foram
+validados com o `glslang` (compilacao e link vertex+fragment) e renderizados em WebGL por software. Em especial:
+- o visual final (cores, brilho, velocidade) so se confirma no jogo; WebGL usa GLSL ES e o Minecraft usa `#version 150`
+- o carregamento do `ShaderInstance` e do `PostChain` no cliente real
+- os uniforms `GameTime`, `FogStart` e `FogEnd` preenchidos pelo jogo
+- as particulas pequenas continuam sendo as do Minecraft (nao ha particula em GLSL), e nao ha bloom real
+
 ## Simplificacoes (nao existem ainda)
 - Max cast (carregar o golpe) e mana: nao existem. So cooldown (valores nossos, ajuste nos arquivos *Abilities.java).
 - Custos de vida (Itto Kaso, Blood) funcionam. Ritual of Balance gasta fome no lugar de mana.

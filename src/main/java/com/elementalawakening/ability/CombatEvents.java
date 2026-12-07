@@ -60,8 +60,10 @@ public class CombatEvents {
                 AbilityUtil.actionbar(vp, "Singularity! Defesa 2x por 8s.");
             }
             // Temporal Shift: teleporta ate quem atacou e acerta com raio
+            // (o contra-ataque tambem respeita o PvP: se o atacante e um jogador e o PvP esta desligado,
+            //  nao teleporta nem devolve dano, e o buff fica guardado)
             if (Buffs.active(vp, "temporal_shift") && source instanceof LivingEntity attackerEntity
-                    && attackerEntity != vp) {
+                    && AbilityUtil.canTarget(vp, attackerEntity)) {
                 Buffs.clear(vp, "temporal_shift");
                 Vec3 back = attackerEntity.position().subtract(
                         AbilityUtil.flat(attackerEntity.getLookAngle()).scale(1.5));

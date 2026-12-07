@@ -195,6 +195,7 @@ public final class Cine {
             ScreenFx.shake(level, g, 40, 16, 0.5F + R * 0.07F);
             ScreenFx.flash(level, g, 30, 7, 0.4F, lighten(c));
             ScreenFx.zoom(level, g, 30, 14, 0.12F);
+            ScreenFx.shockwave(level, g, 40, 26, Math.min(1.3F, 0.55F + R * 0.06F), lighten(c));
             if (size >= 8.0F) ScreenFx.bars(level, g, 40, Math.min(L, 70));
         });
 
