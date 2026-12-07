@@ -38,7 +38,8 @@ public final class FireAbilities {
         ServerLevel level = p.serverLevel();
         boolean max = Charge.full(p);
         AbilityUtil.sound(level, p.position(), SoundEvents.BLAZE_SHOOT, 1.0F, max ? 0.6F : 1.0F);
-        AbilityUtil.circle(level, p.position(), ELEMENT, 1.8F, 14);
+        // FIREBALL (carga): bola de fogo crescendo na frente da mao, sem circulo
+        Fx.make(level, FxEntity.SPHERE, p.getEyePosition().add(AbilityUtil.flat(p.getLookAngle()).scale(1.2)).add(0, -0.4, 0), null, ELEMENT.color, 0.5F, 0F, 14, FxEntity.PULSE | FxEntity.FLICKER);
 
         if (!max) {
             Shots.shoot(p, 1.3, 40, ParticleTypes.FLAME, (pos, t) -> {

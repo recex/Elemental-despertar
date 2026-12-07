@@ -42,7 +42,9 @@ public final class EarthAbilities {
     private static boolean tremor(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 2.6F, 40);
+        // TREMOR: rochas que saltam do chao ao redor e onda baixa, sem circulo
+        Shapes.spikes(level, AbilityUtil.ground(level, c), E.color, 8, 2.4, 0.5F, 1.6F, 30);
+        Fx.shockwave(level, AbilityUtil.ground(level, c), E.color, 3.0F);
         AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 0.8F, 0.6F);
         AbilityUtil.column(level, DIRT, c, 4, 14, 0.7);
         AbilityUtil.blast(p, c, 2.2, 5.0F * MULT, 30, 0.8, 0);
@@ -71,7 +73,8 @@ public final class EarthAbilities {
     private static boolean stoneskin(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Buffs.set(p, "stoneskin", 600); // 30s, metade do dano recebido
-        AbilityUtil.circle(level, p.position(), E, 2.6F, 60);
+        // STONESKIN: casca de pedra cobrindo o corpo (cupula rochosa), sem circulo
+        FxEntity.spawn(level, new FxEntity.Spec(FxEntity.DOME).pos(p.position()).color(E.color).r(1.5F).life(60).style(FxEntity.SOLID | FxEntity.PULSE).grow(FxEntity.POP));
         Scheduler.repeat(30, 20, i -> {
             if (p.isAlive() && Buffs.active(p, "stoneskin")) {
                 AbilityUtil.fx(level, DIRT, p.position().add(0, 1, 0), 10, 0.5, 0.05);

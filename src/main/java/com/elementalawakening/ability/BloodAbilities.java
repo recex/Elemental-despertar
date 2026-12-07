@@ -41,7 +41,9 @@ public final class BloodAbilities {
         AbilityUtil.hit(p, t, 5.0F);
         p.heal(p.getMaxHealth() * 0.1F);
         AbilityUtil.line(level, AbilityUtil.BLOOD_DUST, t.position().add(0, 1, 0), p.position().add(0, 1, 0), 16);
-        AbilityUtil.circle(level, t.position(), E, 2.2F, 30);
+        // TRANSFUSION: esferas de sangue sugadas do alvo para voce, sem circulo
+        Fx.make(level, FxEntity.SPHERE, t.position().add(0, 1.0, 0), null, E.color, 0.7F, 0F, 14, FxEntity.PULSE | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.SPHERE, p.position().add(0, 1.2, 0), null, E.color, 0.5F, 0F, 14, FxEntity.PULSE);
         return true;
     }
 
@@ -67,7 +69,9 @@ public final class BloodAbilities {
         if (!AbilityUtil.payHealth(p, 0.10F)) return false;
         ServerLevel level = p.serverLevel();
         Buffs.set(p, "barrier", 80); // 4s sem receber dano
-        AbilityUtil.circle(level, p.position(), E, 2.6F, 80);
+        // BLOOD BARRIER: bolha de sangue envolvendo voce por 4s (cupula + esfera pulsando), sem circulo
+        Fx.make(level, FxEntity.DOME, p.position(), null, E.color, 1.8F, 0F, 80, FxEntity.PULSE | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.SPHERE, p.position().add(0, 1.0, 0), null, E.color, 1.5F, 0F, 80, FxEntity.PULSE | FxEntity.FLICKER);
         Scheduler.repeat(4, 20, i -> {
             if (p.isAlive()) AbilityUtil.ring(level, p.position(), 1.2, AbilityUtil.BLOOD_DUST);
         });
@@ -77,7 +81,9 @@ public final class BloodAbilities {
     private static boolean manipulation(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 9.6F, 40);
+        // BLOOD MANIPULATION: estacas de sangue brotando em volta (wiki: tracking projectiles), sem circulo
+        Shapes.spikes(level, AbilityUtil.ground(level, c), E.color, 14, 8.0, 0.4F, 2.8F, 36);
+        Fx.shockwave(level, AbilityUtil.ground(level, c), E.color, 9.0F);
         for (LivingEntity e : AbilityUtil.around(p, c, 9, 4)) {
             AbilityUtil.hit(p, e, Buffs.active(e, "plague") ? 8.0F : 4.0F);
             p.heal(p.getMaxHealth() * 0.05F);
@@ -92,7 +98,8 @@ public final class BloodAbilities {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
         Vec3 orb = c.add(0, 1.5, 0);
-        AbilityUtil.circle(level, c, E, 2.8F, 200);
+        // BLOOD SENTINELS: sentinelas de sangue: estacas ao redor que ficam por 10s, sem circulo
+        Shapes.spikes(level, AbilityUtil.ground(level, c), E.color, 6, 2.2, 0.3F, 2.4F, 200);
         Scheduler.repeat(13, 15, i -> {
             AbilityUtil.fx(level, AbilityUtil.BLOOD_DUST, orb, 20, 0.3, 0.02);
             List<LivingEntity> list = AbilityUtil.around(p, c, 8, 6);

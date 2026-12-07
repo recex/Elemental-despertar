@@ -66,7 +66,9 @@ public final class GravityAbilities {
             AbilityUtil.sound(level, pos, SoundEvents.GENERIC_EXPLODE, 1.0F, 0.7F);
             AbilityUtil.fx(level, ParticleTypes.POOF, pos, 40, 1.2, 0.15);
             AbilityUtil.blast(p, pos, 3.2, 6.0F, 0, 0.6, 1.8);
-            AbilityUtil.circle(level, pos, E, 3.4F, 30);
+            // PUSH: onda de gravidade a partir do impacto, sem circulo
+            Fx.shockwave(level, AbilityUtil.ground(level, pos), E.color, 3.4F);
+            Fx.make(level, FxEntity.SPHERE, pos, null, E.color, 1.4F, 0F, 10, FxEntity.EXPAND | FxEntity.FLICKER);
         });
         return true;
     }
@@ -87,7 +89,9 @@ public final class GravityAbilities {
                 double h = Math.max(0, startY - p.getY());
                 double r = Math.min(10.0, 4.0 + h * 0.3);
                 Vec3 c = p.position();
-                AbilityUtil.circle(level, c, E, (float) (r * 1.1), 40);
+                // SKY HAMMER: bloco denso de gravidade que cai e abre onda; o tamanho segue o raio
+                FxEntity.spawn(level, new FxEntity.Spec(FxEntity.BOX).pos(AbilityUtil.ground(level, c).add(0, 1.0, 0)).dir(new Vec3(0, 1, 0)).color(0x2A0A4A).r((float) (r * 0.5)).h((float) (r * 0.7)).life(18).style(FxEntity.SOLID | FxEntity.POP).grow(FxEntity.POP));
+                Fx.shockwave(level, AbilityUtil.ground(level, c), E.color, (float) r);
                 AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 2.0F, 0.5F);
                 AbilityUtil.fx(level, DIRT, c.add(0, 0.5, 0), 100, r * 0.5, 0.3);
                 AbilityUtil.ring(level, c, r, ParticleTypes.POOF);
@@ -103,7 +107,9 @@ public final class GravityAbilities {
     private static boolean rise(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 4.4F, 60);
+        // RISE: coluna anti-gravidade (funil subindo + disco no topo), sem circulo
+        Fx.make(level, FxEntity.FUNNEL, AbilityUtil.ground(level, c), new Vec3(0, 1, 0), E.color, 2.2F, 7.0F, 60, FxEntity.SPIN | FxEntity.RISE);
+        Fx.make(level, FxEntity.DISC, AbilityUtil.ground(level, c).add(0, 6.0, 0), new Vec3(0, 1, 0), 0xFFFFFF, 1.8F, 0.2F, 60, FxEntity.SPIN | FxEntity.PULSE);
         AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 1.0F, 0.5F);
         AbilityUtil.fx(level, DIRT, c.add(0, 1, 0), 120, 2.0, 0.25);
         AbilityUtil.blast(p, c, 4, 3.0F, 0, 1.3, 0);

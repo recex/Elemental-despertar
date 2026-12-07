@@ -6,7 +6,7 @@ def formula(c):
     if re.search(r'AbilityUtil\.blast\(',c): f.append('explosao')
     if re.search(r'Shots\.shoot\(',c): f.append('projetil')
     if re.search(r'Shots\.beam',c): f.append('raio')
-    m=re.findall(r'Shapes\.(\w+)\(',c)
+    m=re.findall(r'Shapes\.(\w+)\(',c)+['fx_'+x.lower() for x in re.findall(r'FxEntity\.(SPHERE|PILLAR|SPIKE|BEAM|RING|DOME|FUNNEL|DISC|BOX|ROCK)\b',c)]
     if re.search(r'Fx\.make\(|FxEntity\.',c) or m: f.append('forma3D'+(':'+'/'.join(sorted(set(m))) if m else ''))
     if re.search(r'Fx\.signature\(|Fx\.impact\(|Fx\.shockwave\(',c): f.append('fx_pronto')
     if re.search(r'Scheduler\.(run|repeat)',c): f.append('agendado')

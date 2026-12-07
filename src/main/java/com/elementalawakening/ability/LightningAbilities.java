@@ -39,7 +39,10 @@ public final class LightningAbilities {
         });
         AbilityUtil.fx(level, ParticleTypes.ELECTRIC_SPARK, end, 25, 0.5, 0.2);
         if (Charge.full(p)) { // MAX CAST: o raio vira um orbe que deixa uma zona de relampagos
-            AbilityUtil.circle(level, end, E, 5.5F, 90);
+            // THUNDERBOLT: descarga na chegada: esfera eletrica que estoura + onda, aro pequeno no chao
+            AbilityUtil.circle(level, end, E, 2.4F, 90);
+            Fx.make(level, FxEntity.SPHERE, end.add(0, 1.0, 0), null, E.color, 2.6F, 0F, 12, FxEntity.EXPAND | FxEntity.FLICKER);
+            Fx.shockwave(level, AbilityUtil.ground(level, end), E.color, 5.5F);
             Scheduler.repeat(8, 10, i -> {
                 Vec3 q = AbilityUtil.randomInDisc(p.getRandom(), end, 4.0);
                 AbilityUtil.lightning(level, q);
@@ -88,7 +91,9 @@ public final class LightningAbilities {
 
     private static boolean cloak(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
-        AbilityUtil.circle(level, p.position(), E, 2.6F, 200);
+        // LIGHTNING CLOAK: manto eletrico: aneis girando em volta do corpo e esfera pulsando, sem circulo
+        Fx.make(level, FxEntity.RING, p.position().add(0, 1.0, 0), new Vec3(0.2, 1, 0.1), E.color, 1.2F, 0.05F, 200, FxEntity.SPIN | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.RING, p.position().add(0, 1.0, 0), new Vec3(1, 0.2, 0.3), 0xFFFFFF, 1.0F, 0.04F, 200, FxEntity.SPIN | FxEntity.FLICKER);
         Vec3 end = AbilityUtil.rayEnd(p, 9);
         AbilityUtil.line(level, ParticleTypes.ELECTRIC_SPARK, p.position().add(0, 1, 0), end, 20);
         AbilityUtil.teleport(p, end.subtract(0, p.getEyeHeight(), 0));

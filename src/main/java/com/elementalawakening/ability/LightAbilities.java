@@ -74,7 +74,9 @@ public final class LightAbilities {
     private static boolean radiance(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 8.4F, 310);
+        // STUNNING RADIANCE: sol de luz acima de voce (esfera + raios em leque), sem circulo gigante
+        Fx.make(level, FxEntity.SPHERE, c.add(0, 7, 0), null, 0xFFFFFF, 1.6F, 0F, 310, FxEntity.PULSE | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.DOME, AbilityUtil.ground(level, c), null, E.color, 8.0F, 0F, 310, FxEntity.PULSE | FxEntity.FLICKER);
         AbilityUtil.actionbar(p, "Stunning Radiance: 15s");
         Scheduler.repeat(30, 10, i -> {
             for (int k = 0; k < 6; k++) {
@@ -88,7 +90,8 @@ public final class LightAbilities {
 
     private static boolean blink(ServerPlayer p) {
         Vec3 end = AbilityUtil.rayEnd(p, 30);
-        AbilityUtil.circle(p.serverLevel(), p.position(), E, 2.0F, 20);
+        // BLINK: raio de luz subindo no ponto de partida, sem circulo
+        Shapes.beamDown(p.serverLevel(), AbilityUtil.ground(p.serverLevel(), p.position()), E.color, 0.4F, 6.0F, 12);
         AbilityUtil.teleport(p, end.subtract(0, p.getEyeHeight(), 0));
         AbilityUtil.fx(p.serverLevel(), ParticleTypes.END_ROD, p.position().add(0, 1, 0), 40, 0.5, 0.2);
         return true;

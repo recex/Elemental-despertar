@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -34,7 +35,9 @@ public final class CelestialAbilities {
     private static boolean solfire(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Buffs.set(p, "solfire", 200); // dano 1.75x por 10s
-        AbilityUtil.circle(level, p.position(), E, 2.8F, 200);
+        // SOLFIRE: pequeno sol em chamas orbitando o corpo (buff de dano 1.75x), sem circulo
+        Fx.make(level, FxEntity.SPHERE, p.position().add(0, 1.0, 0), null, 0xFFB347, 0.7F, 0F, 200, FxEntity.PULSE | FxEntity.FLICKER);
+        FxEntity.spawn(level, new FxEntity.Spec(FxEntity.SPHERE).pos(p.position().add(0, 1.0, 0)).color(E.color).r(0.25F).life(200).style(FxEntity.PULSE).orbit(1.3F, 0.3F, 0F));
         Scheduler.repeat(20, 10, i -> {
             if (p.isAlive()) AbilityUtil.fx(level, ParticleTypes.FLAME, p.position().add(0, 1, 0), 15, 0.5, 0.03);
         });
@@ -67,14 +70,18 @@ public final class CelestialAbilities {
                 });
                 Scheduler.run(15, () -> AbilityUtil.blast(p, pos, 4.0, 5.0F, 0, 0.4, 0.4));
             }
-            AbilityUtil.circle(level, pos, E, 3.4F, 40);
+            // PLANET THROW: o planeta (esfera) que bate, com anel de Saturno e onda, sem circulo
+            Fx.make(level, FxEntity.SPHERE, pos, null, E.color, 1.8F, 0F, 20, FxEntity.EXPAND | FxEntity.FLICKER);
+            Fx.make(level, FxEntity.RING, pos, new Vec3(0.3, 1, 0), 0xFFE9B0, 2.6F, 0.1F, 20, FxEntity.SPIN | FxEntity.EXPAND);
+            Fx.shockwave(level, AbilityUtil.ground(level, pos), E.color, 3.4F);
         });
         return true;
     }
 
     private static boolean lariat(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
-        AbilityUtil.circle(level, p.position(), E, 2.4F, 20);
+        // LIGHTSPEED LARIAT: faixa de luz do dash (feixe deitado ao longo da direcao), sem circulo
+        Fx.make(level, FxEntity.BEAM, p.position().add(0, 1.0, 0), AbilityUtil.flat(p.getLookAngle()), E.color, 0.5F, 7.0F, 14, FxEntity.FLICKER);
         Scheduler.run(6, () -> {
             if (!p.isAlive()) return;
             Vec3 start = p.position();
@@ -96,7 +103,10 @@ public final class CelestialAbilities {
     private static boolean supernova(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 8.4F, 40);
+        // SUPERNOVA: estrela que incha e estoura em onda (sem circulo)
+        Fx.make(level, FxEntity.SPHERE, c.add(0, 1.2, 0), null, 0xFFF1B8, 1.2F, 0F, 14, FxEntity.EXPAND | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.SPHERE, c.add(0, 1.2, 0), null, E.color, 4.0F, 0F, 14, FxEntity.EXPAND);
+        Fx.shockwave(level, AbilityUtil.ground(level, c), E.color, 8.0F);
         AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 2.0F, 0.6F);
         AbilityUtil.fx(level, ParticleTypes.EXPLOSION_EMITTER, c.add(0, 1, 0), 1, 0, 0);
         AbilityUtil.fx(level, ParticleTypes.FLASH, c.add(0, 1, 0), 1, 0, 0);
@@ -109,7 +119,10 @@ public final class CelestialAbilities {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 35);
         Vec3 orb = c.add(0, 2.5, 0);
-        AbilityUtil.circle(level, c, E, 7.4F, 110);
+        // HARBINGER: ORBE branco flutuando (wiki: "white orb above") com orbes menores girando em volta; so um aro fino no chao
+        AbilityUtil.circle(level, c, E, 3.0F, 110);
+        Fx.make(level, FxEntity.SPHERE, orb, null, 0xFFFFFF, 1.1F, 0F, 110, FxEntity.PULSE | FxEntity.FLICKER);
+        for (int k = 0; k < 4; k++) FxEntity.spawn(level, new FxEntity.Spec(FxEntity.SPHERE).pos(orb).color(E.color).r(0.35F).life(110).style(FxEntity.PULSE).orbit(2.2F, 0.22F, k * 90F));
         Scheduler.repeat(10, 10, i -> {
             AbilityUtil.fx(level, ParticleTypes.END_ROD, orb, 30, 0.6, 0.05);
             for (LivingEntity e : AbilityUtil.around(p, c, 7, 6)) {

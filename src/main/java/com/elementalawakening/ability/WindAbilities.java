@@ -83,7 +83,9 @@ public final class WindAbilities {
                         AbilityUtil.fx(level, ParticleTypes.POOF, pos, 150, 3.0, 0.3);
                         AbilityUtil.fx(level, ParticleTypes.EXPLOSION_EMITTER, pos, 1, 0, 0);
                         AbilityUtil.blast(p, pos, 6, 14.0F, 40, 1.1, 1.5);
-                        AbilityUtil.circle(level, pos, E, 6.4F, 40);
+                        // HIGH PRESSURE BOMB: o ar comprimido estoura em tornado + onda, sem circulo
+                        Shapes.tornado(level, AbilityUtil.ground(level, pos), E.color, 4.5F, 11.0F, 36);
+                        Fx.shockwave(level, AbilityUtil.ground(level, pos), E.color, 6.4F);
                     });
         });
         return true;

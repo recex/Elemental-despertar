@@ -39,7 +39,8 @@ public final class WaterAbilities {
             for (LivingEntity e : AbilityUtil.around(p, pos, 2.5, 3)) {
                 e.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 2));
             }
-            AbilityUtil.circle(level, pos, E, 2.4F, 30);
+            // WATER BLAST: poca/lump de agua no impacto (wiki: "lump of water"), sem circulo
+            Shapes.pool(level, AbilityUtil.ground(level, pos), E.color, 2.0F, 40);
         });
         return true;
     }
@@ -51,7 +52,8 @@ public final class WaterAbilities {
             AbilityUtil.sound(level, pos, SoundEvents.GENERIC_EXPLODE, 1.0F, 1.4F);
             AbilityUtil.column(level, ParticleTypes.SPLASH, pos, 7, 10, 0.8);
             AbilityUtil.blast(p, pos, 3.2, 7.0F, 0, 0.7, 0.2);
-            AbilityUtil.circle(level, pos, E, 3.4F, 40);
+            // WATER BOMB: explode em PILAR de agua (wiki), sem circulo
+            Shapes.pillar(level, AbilityUtil.ground(level, pos), E.color, 1.2F, 8.0F, 20);
         });
         return true;
     }
