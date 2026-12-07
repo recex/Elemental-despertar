@@ -15,7 +15,7 @@ import java.util.Random;
 /** Efeitos de tela do cliente (tremor de camera, clarao, zoom, barras de cinema). */
 @Mod.EventBusSubscriber(modid = ElementalMod.MODID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public final class ClientFx {
-    public static final int SHAKE = 0, FLASH = 1, ZOOM = 2, BARS = 3;
+    public static final int SHAKE = 0, FLASH = 1, ZOOM = 2, BARS = 3, SHOCKWAVE = 4;
 
     private static final Random RNG = new Random();
 
@@ -53,6 +53,7 @@ public final class ClientFx {
                 barsT = ticks;
                 barsMax = ticks;
             }
+            case SHOCKWAVE -> com.elementalawakening.client.ShockwaveFx.start(ticks, strength, color);
             default -> { }
         }
     }
@@ -64,6 +65,7 @@ public final class ClientFx {
         if (flashT > 0) flashT--;
         if (zoomT > 0) zoomT--;
         if (barsT > 0) barsT--;
+        com.elementalawakening.client.ShockwaveFx.tick();
     }
 
     @SubscribeEvent
@@ -106,6 +108,6 @@ public final class ClientFx {
     }
 
     public static boolean active() {
-        return Minecraft.getInstance().level != null && (shakeT > 0 || flashT > 0 || zoomT > 0 || barsT > 0);
+        return Minecraft.getInstance().level != null && (shakeT > 0 || flashT > 0 || zoomT > 0 || barsT > 0 || com.elementalawakening.client.ShockwaveFx.active());
     }
 }

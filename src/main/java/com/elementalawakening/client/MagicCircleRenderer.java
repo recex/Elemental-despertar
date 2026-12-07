@@ -122,7 +122,7 @@ public class MagicCircleRenderer extends EntityRenderer<MagicCircleEntity> {
         PoseStack.Pose last = pose.last();
         Matrix4f m = last.pose();
         Matrix3f n = last.normal();
-        VertexConsumer vc = buffer.getBuffer(RenderType.eyes(texture)); // eyes = brilho aditivo
+        VertexConsumer vc = buffer.getBuffer(circleType(texture));
 
         vertex(vc, m, n, -size, 0.0F, -size, 0.0F, 0.0F, 0.0F, 1.0F, 0.0F, r, g, b, a);
         vertex(vc, m, n, -size, 0.0F, size, 0.0F, 1.0F, 0.0F, 1.0F, 0.0F, r, g, b, a);
@@ -141,7 +141,7 @@ public class MagicCircleRenderer extends EntityRenderer<MagicCircleEntity> {
         PoseStack.Pose last = pose.last();
         Matrix4f m = last.pose();
         Matrix3f n = last.normal();
-        VertexConsumer vc = buffer.getBuffer(RenderType.eyes(texture));
+        VertexConsumer vc = buffer.getBuffer(circleType(texture));
 
         vertex(vc, m, n, -size, size, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 1.0F, r, g, b, a);
         vertex(vc, m, n, -size, -size, 0.0F, 0.0F, 1.0F, 0.0F, 0.0F, 1.0F, r, g, b, a);
@@ -153,6 +153,11 @@ public class MagicCircleRenderer extends EntityRenderer<MagicCircleEntity> {
         vertex(vc, m, n, -size, -size, 0.0F, 0.0F, 1.0F, 0.0F, 0.0F, -1.0F, r, g, b, a);
         vertex(vc, m, n, -size, size, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, -1.0F, r, g, b, a);
         pose.popPose();
+    }
+
+    /** Shader GLSL proprio quando carregou; senao o visual antigo (RenderType.eyes = brilho aditivo simples). */
+    private static RenderType circleType(ResourceLocation texture) {
+        return ModShaders.circleReady() ? ModShaders.circle(texture) : RenderType.eyes(texture);
     }
 
     private static void vertex(VertexConsumer vc, Matrix4f matrix, Matrix3f normal,

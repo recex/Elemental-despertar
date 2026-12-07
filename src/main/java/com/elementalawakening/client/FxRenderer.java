@@ -121,7 +121,7 @@ public class FxRenderer extends EntityRenderer<FxEntity> {
             float cr = r + (1.0F - r) * 0.55F; // nucleo mais claro
             float cg = g + (1.0F - g) * 0.55F;
             float cb = b + (1.0F - b) * 0.55F;
-            Emitter em = new Emitter(buffer.getBuffer(RenderType.lightning()), m, nm, false);
+            Emitter em = new Emitter(buffer.getBuffer(ModShaders.energyReady() ? ModShaders.energy() : RenderType.lightning()), m, nm, false);
             draw(em, e.getShape(), rad, hei, age, r, g, b, alpha * 0.32F, 1.0F);
             draw(em, e.getShape(), rad, hei, age, cr, cg, cb, alpha * 0.8F, 0.5F);
         }
