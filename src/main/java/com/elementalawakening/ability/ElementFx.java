@@ -69,6 +69,7 @@ public final class ElementFx {
         put(Element.WEB, ParticleTypes.WHITE_ASH, ParticleTypes.POOF);
         put(Element.RUST, ParticleTypes.ASH, ParticleTypes.CRIT);
         put(Element.ECHO, ParticleTypes.WITCH, ParticleTypes.GLOW);
+        put(Element.THREAD, ParticleTypes.CRIT, ParticleTypes.ENCHANTED_HIT);
     }
 
 
@@ -124,6 +125,7 @@ public final class ElementFx {
         model2(Element.GOLD, BOX, 0.18F, 0.5F, SPN | SOL, 0xFFD54A, SPH, 0.25F, 0, PUL, 0xFFF2B0, false);
         model2(Element.WEB, DSC, 0.55F, 0.0F, SPN, 0xE8E8F0, RNG, 0.5F, 0.03F, SPN, 0xFFFFFF, false);
         model2(Element.RUST, ROK, 0.45F, 0, SPN | SOL, 0xB5651D, ROK, 0.22F, 0, SPN | SOL, 0x7A3F10, false);
+        model2(Element.THREAD, RNG, 0.45F, 0.03F, SPN, 0xC2185B, SPK, 0.05F, 1.6F, FLK, 0xFFD6E4, false);
         model2(Element.ECHO, RNG, 0.5F, 0.05F, PUL, 0x9EE8FF, RNG, 0.3F, 0.04F, PUL, 0xFFFFFF, false);
         model2(Element.ICE, SPK, 0.22F, 1.4F, FLK, -1, SPH, 0.16F, 0, PUL, 0xFFFFFF, false);
         model2(Element.NATURE, SPK, 0.12F, 1.1F, SPN, -1, SPH, 0.2F, 0, PUL, 0xB8FF8C, false);

@@ -86,6 +86,7 @@ public final class Fx {
         sig(Element.WEB, Family.TENDRILS, 0xE8E8F0, 0x9090A0);
         sig(Element.RUST, Family.SHARDS, 0xB5651D, 0x7A3F10);
         sig(Element.ECHO, Family.PILLAR_RINGS, 0x9EE8FF, 0xFFFFFF);
+        sig(Element.THREAD, Family.TENDRILS, 0xC2185B, 0xFFD6E4);
     }
 
     private static void family(ServerLevel level, Vec3 g, Element el, float R, int L, RandomSource rnd) {
