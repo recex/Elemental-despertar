@@ -62,6 +62,16 @@ public final class GenAbilities {
         for (LivingEntity e : AbilityUtil.around(p, c, r, 4)) apply(e, f);
     }
 
+    /**
+     * Visual de um golpe generico: a ESTRUTURA 3D do elemento (cristais do Gelo, vortice da Areia, petalas da Sakura...)
+     * vinda de Fx.signature, com so um aro pequeno no chao. Antes todos os 36 elementos novos desenhavam o mesmo circulo
+     * grande com cor diferente, e por isso pareciam iguais.
+     */
+    private static void visual(ServerLevel level, Vec3 c, Element el, float radius, int life) {
+        Fx.signature(level, AbilityUtil.ground(level, c), el, Math.max(2.0F, radius), Math.max(14, Math.min(life, 90)));
+        AbilityUtil.circle(level, c, el, Math.max(1.6F, radius * 0.35F), life);
+    }
+
     // ------------------------------------------------------------------ tipos de golpe
     /** Projetil que explode ao bater. */
     private static Atk proj(String name, int cd, float dmg, float r, double speed, Eff f) {
@@ -72,7 +82,7 @@ public final class GenAbilities {
                 AbilityUtil.sound(level, pos, SoundEvents.GENERIC_EXPLODE, 0.9F, 1.3F);
                 AbilityUtil.blast(p, pos, r, dmg, 0, 0.4, 0.5);
                 applyAround(p, pos, r, f);
-                AbilityUtil.circle(level, pos, el, r * 1.3F + 1.0F, 36);
+                visual(level, pos, el, r * 1.3F + 1.0F, 36);
             });
             return true;
         });
@@ -97,7 +107,7 @@ public final class GenAbilities {
         return new Atk(name, cd, (p, el) -> {
             ServerLevel level = p.serverLevel();
             Vec3 c = p.position();
-            AbilityUtil.circle(level, c, el, r * 1.1F + 1.0F, 34);
+            visual(level, c, el, r * 1.1F + 1.0F, 34);
             AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 1.2F, 0.8F);
             AbilityUtil.blast(p, c, r, dmg, stun, up, out);
             applyAround(p, c, r, f);
@@ -110,7 +120,7 @@ public final class GenAbilities {
         return new Atk(name, cd, (p, el) -> {
             ServerLevel level = p.serverLevel();
             Vec3 c = AbilityUtil.cursor(p, 30);
-            AbilityUtil.circle(level, c, el, r * 1.1F + 1.0F, seconds * 20 + 10);
+            visual(level, c, el, r * 1.1F + 1.0F, seconds * 20 + 10);
             AbilityUtil.sound(level, c, SoundEvents.EVOKER_CAST_SPELL, 1.2F, 0.7F);
             Scheduler.repeat(seconds * 2, 10, i -> {
                 ElementFx.ambient(level, el, c, r);
@@ -128,7 +138,7 @@ public final class GenAbilities {
         return new Atk(name, cd, (p, el) -> {
             ServerLevel level = p.serverLevel();
             Vec3 c = AbilityUtil.cursor(p, 30);
-            AbilityUtil.circle(level, c, el, r * 1.2F + 1.0F, 50);
+            visual(level, c, el, r * 1.2F + 1.0F, 50);
             AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 1.0F, 0.6F);
             Scheduler.repeat(6, 5, i -> {
                 AbilityUtil.column(level, ElementFx.p1(el), c, 7, 6, r * 0.4);
@@ -148,7 +158,7 @@ public final class GenAbilities {
         return new Atk(name, cd, (p, el) -> {
             ServerLevel level = p.serverLevel();
             Vec3 c = AbilityUtil.cursor(p, 35);
-            AbilityUtil.circle(level, c, el, r * 1.1F + 1.0F, count * 4 + 30);
+            visual(level, c, el, r * 1.1F + 1.0F, count * 4 + 30);
             Scheduler.repeat(count, 4, i -> {
                 Vec3 q = AbilityUtil.randomInDisc(p.getRandom(), c, r);
                 AbilityUtil.line(level, ElementFx.p1(el), q.add(0, 12, 0), q, 14);
@@ -168,7 +178,7 @@ public final class GenAbilities {
             Vec3 end = AbilityUtil.rayEnd(p, dist).subtract(0, p.getEyeHeight(), 0);
             Set<LivingEntity> victims = new HashSet<>();
             for (int i = 0; i <= 12; i++) victims.addAll(AbilityUtil.around(p, start.lerp(end, i / 12.0), 2, 3));
-            AbilityUtil.circle(level, start, el, 2.6F, 24);
+            visual(level, start, el, 2.6F, 24);
             AbilityUtil.line(level, ElementFx.p1(el), start.add(0, 1, 0), end.add(0, 1, 0), 26);
             AbilityUtil.line(level, ElementFx.p2(el), start.add(0, 0.5, 0), end.add(0, 0.5, 0), 26);
             AbilityUtil.teleport(p, end);
@@ -189,7 +199,7 @@ public final class GenAbilities {
             ServerLevel level = p.serverLevel();
             Vec3 c = AbilityUtil.cursor(p, 35);
             Vec3 orb = c.add(0, 2.5, 0);
-            AbilityUtil.circle(level, c, el, r * 1.1F + 1.0F, seconds * 20 + 10);
+            visual(level, c, el, r * 1.1F + 1.0F, seconds * 20 + 10);
             Fx.make(level, FxEntity.SPHERE, orb, null, el.color, 0.9F, 0.0F, seconds * 20, FxEntity.PULSE);
             AbilityUtil.sound(level, c, SoundEvents.ENDERMAN_TELEPORT, 1.5F, 0.5F);
             Scheduler.repeat(seconds * 2, 10, i -> {
@@ -218,7 +228,7 @@ public final class GenAbilities {
             if (resist >= 0) p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, ticks, resist));
             if (boost) Buffs.set(p, "traveler", ticks);
             if (heal > 0) p.heal(p.getMaxHealth() * heal);
-            AbilityUtil.circle(level, p.position(), el, 2.8F, ticks);
+            visual(level, p.position(), el, 2.8F, ticks);
             AbilityUtil.sound(level, p.position(), SoundEvents.BEACON_ACTIVATE, 1.0F, 1.2F);
             Scheduler.repeat(seconds * 2, 10, i -> {
                 if (p.isAlive()) ElementFx.ambient(level, el, p.position(), 1.0F);
@@ -232,10 +242,10 @@ public final class GenAbilities {
     private static Atk teleport(String name, int cd, float dmg, double range) {
         return new Atk(name, cd, (p, el) -> {
             ServerLevel level = p.serverLevel();
-            AbilityUtil.circle(level, p.position(), el, 2.4F, 24);
+            visual(level, p.position(), el, 2.4F, 24);
             Vec3 end = AbilityUtil.rayEnd(p, range).subtract(0, p.getEyeHeight(), 0);
             AbilityUtil.teleport(p, end);
-            AbilityUtil.circle(level, end, el, 3.6F, 30);
+            visual(level, end, el, 3.6F, 30);
             AbilityUtil.blast(p, end, 3.0, dmg, 0, 0.5, 0.8);
             return true;
         });
@@ -247,7 +257,7 @@ public final class GenAbilities {
             ServerLevel level = p.serverLevel();
             Vec3 base = AbilityUtil.cursor(p, 30);
             Vec3 orbPos = base.add(0, 1.5, 0);
-            AbilityUtil.circle(level, base, el, 3.4F, seconds * 20);
+            visual(level, base, el, 3.4F, seconds * 20);
             Fx.make(level, FxEntity.SPHERE, orbPos, null, el.color, 0.5F, 0.0F, seconds * 20, FxEntity.PULSE);
             Scheduler.repeat(seconds * 20 / 15, 15, i -> {
                 ElementFx.ambient(level, el, orbPos, 0.8F);
