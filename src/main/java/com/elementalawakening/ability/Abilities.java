@@ -46,6 +46,7 @@ public final class Abilities {
         SETS.put(Element.TIME, TimeAbilities.SET);
         SETS.put(Element.REALITY_COLLAPSE, RealityAbilities.SET);
         SETS.putAll(GenAbilities.all());
+        SETS.put(Element.THREAD, ThreadAbilities.SET);
     }
 
     private Abilities() {}

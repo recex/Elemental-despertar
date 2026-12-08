@@ -1,0 +1,745 @@
+{
+ "total_golpes": 73,
+ "golpes_cuja_formula_existe_em_2+_elementos": 21,
+ "percentual_repetido": 28.8,
+ "golpes_com_forma3D": 69,
+ "golpes_sem_circulo": 64,
+ "formulas_distintas": 59,
+ "ranking_formulas": [
+  {
+   "formula": "explosao+forma3D:skyRain+agendado",
+   "golpes": 3,
+   "elementos": 3
+  },
+  {
+   "formula": "forma3D:fx_ring",
+   "golpes": 3,
+   "elementos": 2
+  },
+  {
+   "formula": "forma3D:fx_ring+agendado",
+   "golpes": 3,
+   "elementos": 3
+  },
+  {
+   "formula": "circulo+forma3D:pool+agendado",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "forma3D:fx_dome/fx_sphere+agendado",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "explosao+forma3D:fx_sphere+fx_pronto",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "so_buff_ou_efeito",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "explosao+forma3D:spikes+fx_pronto",
+   "golpes": 2,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:pillar+fx_pronto+agendado",
+   "golpes": 2,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+projetil+forma3D:fx_sphere+fx_pronto",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "explosao+forma3D:fx_ring/fx_sphere+agendado",
+   "golpes": 2,
+   "elementos": 2
+  },
+  {
+   "formula": "forma3D:fx_sphere",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:spikes+fx_pronto",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:spikes+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_sphere+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+projetil+forma3D:fx_ring/fx_sphere+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_beam+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+forma3D:fx_sphere+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+forma3D:fx_rock/fx_sphere+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "projetil+forma3D:fx_sphere+fx_pronto",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_ring/spikes",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:beamDown/spikes",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_ring/fx_sphere",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_funnel",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:wall",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_dome+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+forma3D:fx_dome+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+raio+forma3D:beamDown/fx_sphere",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_disc/fx_sphere/pillar+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+projetil+raio+forma3D:fx_sphere+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_dome+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:blackHole+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_box+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_disc/fx_funnel",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_dome/fx_ring",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_funnel",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "raio",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:beamDown/fx_dome+fx_pronto",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:beamDown",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+raio+forma3D:fx_sphere+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_sphere+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+forma3D:fx_dome/fx_sphere+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+projetil+forma3D:spikes+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_ring",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_spike/spikes",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:fx_pillar/fx_sphere",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "projetil+forma3D:fx_funnel+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_dome/fx_ring+fx_pronto",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:blackHole+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "circulo+explosao+projetil+forma3D:fx_ring+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_dome/fx_pillar/fx_sphere+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:fx_funnel/fx_ring+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+projetil+forma3D:pool",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+projetil+forma3D:pillar",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:pillar+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "forma3D:tornado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:tornado+agendado",
+   "golpes": 1,
+   "elementos": 1
+  },
+  {
+   "formula": "explosao+forma3D:tornado+fx_pronto+agendado",
+   "golpes": 1,
+   "elementos": 1
+  }
+ ],
+ "golpes": [
+  {
+   "elemento": "Blood",
+   "golpe": "transfusion",
+   "formula": "forma3D:fx_sphere",
+   "linhas": 13
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "plague",
+   "formula": "circulo+forma3D:pool+agendado",
+   "linhas": 15
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "barrier",
+   "formula": "forma3D:fx_dome/fx_sphere+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "manipulation",
+   "formula": "forma3D:spikes+fx_pronto",
+   "linhas": 12
+  },
+  {
+   "elemento": "Blood",
+   "golpe": "sentinels",
+   "formula": "forma3D:spikes+agendado",
+   "linhas": 16
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "solfire",
+   "formula": "forma3D:fx_sphere+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "planetThrow",
+   "formula": "explosao+projetil+forma3D:fx_ring/fx_sphere+fx_pronto+agendado",
+   "linhas": 30
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "lariat",
+   "formula": "forma3D:fx_beam+agendado",
+   "linhas": 19
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "supernova",
+   "formula": "explosao+forma3D:fx_sphere+fx_pronto",
+   "linhas": 12
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "harbinger",
+   "formula": "circulo+forma3D:fx_sphere+agendado",
+   "linhas": 16
+  },
+  {
+   "elemento": "Celestial",
+   "golpe": "meteor",
+   "formula": "circulo+explosao+forma3D:fx_rock/fx_sphere+agendado",
+   "linhas": 29
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "expulsion",
+   "formula": "projetil+forma3D:fx_sphere+fx_pronto",
+   "linhas": 11
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "chains",
+   "formula": "forma3D:fx_ring/spikes",
+   "linhas": 12
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "cull",
+   "formula": "forma3D:beamDown/spikes",
+   "linhas": 9
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "soulHarvest",
+   "formula": "forma3D:fx_ring/fx_sphere",
+   "linhas": 13
+  },
+  {
+   "elemento": "Darkness",
+   "golpe": "imbue",
+   "formula": "forma3D:fx_funnel",
+   "linhas": 10
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "grounded",
+   "formula": "so_buff_ou_efeito",
+   "linhas": 3
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "tremor",
+   "formula": "explosao+forma3D:spikes+fx_pronto",
+   "linhas": 9
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "earthWall",
+   "formula": "forma3D:wall",
+   "linhas": 16
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "stoneskin",
+   "formula": "forma3D:fx_dome+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Earth",
+   "golpe": "fissure",
+   "formula": "explosao+forma3D:spikes+fx_pronto",
+   "linhas": 10
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "lightfall",
+   "formula": "explosao+forma3D:skyRain+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "consecrate",
+   "formula": "circulo+explosao+forma3D:fx_dome+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "lightblast",
+   "formula": "explosao+raio+forma3D:beamDown/fx_sphere",
+   "linhas": 9
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "eclipse",
+   "formula": "explosao+forma3D:fx_disc/fx_sphere/pillar+fx_pronto+agendado",
+   "linhas": 16
+  },
+  {
+   "elemento": "Eclipse",
+   "golpe": "ritual",
+   "formula": "forma3D:fx_ring",
+   "linhas": 11
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "fireball",
+   "formula": "circulo+explosao+projetil+raio+forma3D:fx_sphere+agendado",
+   "linhas": 34
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "eruption",
+   "formula": "forma3D:pillar+fx_pronto+agendado",
+   "linhas": 19
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "firePulse",
+   "formula": "forma3D:fx_dome+fx_pronto+agendado",
+   "linhas": 22
+  },
+  {
+   "elemento": "Fire",
+   "golpe": "ittoKaso",
+   "formula": "forma3D:pillar+fx_pronto+agendado",
+   "linhas": 23
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "crush",
+   "formula": "forma3D:blackHole+agendado",
+   "linhas": 14
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "push",
+   "formula": "explosao+projetil+forma3D:fx_sphere+fx_pronto",
+   "linhas": 11
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "skyhammer",
+   "formula": "explosao+forma3D:fx_box+fx_pronto+agendado",
+   "linhas": 28
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "rise",
+   "formula": "explosao+forma3D:fx_disc/fx_funnel",
+   "linhas": 10
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "fall",
+   "formula": "explosao",
+   "linhas": 17
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "pressure",
+   "formula": "forma3D:fx_dome/fx_ring",
+   "linhas": 20
+  },
+  {
+   "elemento": "Gravity",
+   "golpe": "flux",
+   "formula": "explosao+forma3D:fx_funnel",
+   "linhas": 9
+  },
+  {
+   "elemento": "Light",
+   "golpe": "lightbeam",
+   "formula": "raio",
+   "linhas": 5
+  },
+  {
+   "elemento": "Light",
+   "golpe": "beacon",
+   "formula": "forma3D:beamDown/fx_dome+fx_pronto",
+   "linhas": 15
+  },
+  {
+   "elemento": "Light",
+   "golpe": "wrath",
+   "formula": "explosao+forma3D:skyRain+agendado",
+   "linhas": 11
+  },
+  {
+   "elemento": "Light",
+   "golpe": "radiance",
+   "formula": "forma3D:fx_dome/fx_sphere+agendado",
+   "linhas": 14
+  },
+  {
+   "elemento": "Light",
+   "golpe": "blink",
+   "formula": "forma3D:beamDown",
+   "linhas": 6
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "thunderbolt",
+   "formula": "circulo+explosao+raio+forma3D:fx_sphere+fx_pronto+agendado",
+   "linhas": 19
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "discharge",
+   "formula": "explosao+forma3D:fx_sphere+fx_pronto+agendado",
+   "linhas": 13
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "stormcloud",
+   "formula": "circulo+forma3D:fx_dome/fx_sphere+agendado",
+   "linhas": 18
+  },
+  {
+   "elemento": "Lightning",
+   "golpe": "cloak",
+   "formula": "forma3D:fx_ring+agendado",
+   "linhas": 12
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "metalBlast",
+   "formula": "explosao+projetil+forma3D:spikes+agendado",
+   "linhas": 15
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "magnetism",
+   "formula": "explosao+forma3D:fx_ring",
+   "linhas": 9
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "spikeUpheaval",
+   "formula": "explosao+forma3D:fx_spike/spikes",
+   "linhas": 10
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "bombardment",
+   "formula": "explosao+forma3D:skyRain+agendado",
+   "linhas": 12
+  },
+  {
+   "elemento": "Metal",
+   "golpe": "metalRod",
+   "formula": "forma3D:fx_pillar/fx_sphere",
+   "linhas": 11
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "distortion",
+   "formula": "explosao+projetil+forma3D:fx_sphere+fx_pronto",
+   "linhas": 12
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "fracture",
+   "formula": "explosao+forma3D:fx_ring/fx_sphere+agendado",
+   "linhas": 12
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "sphereCollapse",
+   "formula": "projetil+forma3D:fx_funnel+agendado",
+   "linhas": 16
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "dissonance",
+   "formula": "explosao+forma3D:fx_dome/fx_ring+fx_pronto",
+   "linhas": 10
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "traveler",
+   "formula": "forma3D:fx_ring+agendado",
+   "linhas": 13
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "blackSun",
+   "formula": "explosao+forma3D:blackHole+agendado",
+   "linhas": 20
+  },
+  {
+   "elemento": "Reality",
+   "golpe": "collapse",
+   "formula": "explosao+forma3D:fx_sphere+fx_pronto",
+   "linhas": 11
+  },
+  {
+   "elemento": "Time",
+   "golpe": "divergence",
+   "formula": "forma3D:fx_ring",
+   "linhas": 8
+  },
+  {
+   "elemento": "Time",
+   "golpe": "revert",
+   "formula": "explosao+forma3D:fx_ring/fx_sphere+agendado",
+   "linhas": 21
+  },
+  {
+   "elemento": "Time",
+   "golpe": "temporalShift",
+   "formula": "forma3D:fx_ring",
+   "linhas": 5
+  },
+  {
+   "elemento": "Time",
+   "golpe": "timeBomb",
+   "formula": "circulo+explosao+projetil+forma3D:fx_ring+agendado",
+   "linhas": 34
+  },
+  {
+   "elemento": "Time",
+   "golpe": "interdiction",
+   "formula": "explosao+forma3D:fx_dome/fx_pillar/fx_sphere+fx_pronto+agendado",
+   "linhas": 41
+  },
+  {
+   "elemento": "Time",
+   "golpe": "fastForward",
+   "formula": "forma3D:fx_ring+agendado",
+   "linhas": 9
+  },
+  {
+   "elemento": "Time",
+   "golpe": "destruction",
+   "formula": "explosao+forma3D:fx_funnel/fx_ring+fx_pronto+agendado",
+   "linhas": 23
+  },
+  {
+   "elemento": "Water",
+   "golpe": "waterBlast",
+   "formula": "explosao+projetil+forma3D:pool",
+   "linhas": 12
+  },
+  {
+   "elemento": "Water",
+   "golpe": "waterBomb",
+   "formula": "explosao+projetil+forma3D:pillar",
+   "linhas": 10
+  },
+  {
+   "elemento": "Water",
+   "golpe": "geyser",
+   "formula": "explosao+forma3D:pillar+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Water",
+   "golpe": "evaporation",
+   "formula": "circulo+forma3D:pool+agendado",
+   "linhas": 13
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "gale",
+   "formula": "so_buff_ou_efeito",
+   "linhas": 12
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "risingWind",
+   "formula": "forma3D:tornado",
+   "linhas": 7
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "microburst",
+   "formula": "explosao+forma3D:tornado+agendado",
+   "linhas": 10
+  },
+  {
+   "elemento": "Wind",
+   "golpe": "pressureBomb",
+   "formula": "explosao+forma3D:tornado+fx_pronto+agendado",
+   "linhas": 20
+  }
+ ]
+}

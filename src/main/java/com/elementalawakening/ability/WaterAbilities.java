@@ -1,6 +1,7 @@
 package com.elementalawakening.ability;
 
 import com.elementalawakening.element.Element;
+import com.elementalawakening.entity.FxEntity;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -38,7 +39,8 @@ public final class WaterAbilities {
             for (LivingEntity e : AbilityUtil.around(p, pos, 2.5, 3)) {
                 e.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 2));
             }
-            AbilityUtil.circle(level, pos, E, 2.4F, 30);
+            // WATER BLAST: poca/lump de agua no impacto (wiki: "lump of water"), sem circulo
+            Shapes.pool(level, AbilityUtil.ground(level, pos), E.color, 2.0F, 40);
         });
         return true;
     }
@@ -50,7 +52,8 @@ public final class WaterAbilities {
             AbilityUtil.sound(level, pos, SoundEvents.GENERIC_EXPLODE, 1.0F, 1.4F);
             AbilityUtil.column(level, ParticleTypes.SPLASH, pos, 7, 10, 0.8);
             AbilityUtil.blast(p, pos, 3.2, 7.0F, 0, 0.7, 0.2);
-            AbilityUtil.circle(level, pos, E, 3.4F, 40);
+            // WATER BOMB: explode em PILAR de agua (wiki), sem circulo
+            Shapes.pillar(level, AbilityUtil.ground(level, pos), E.color, 1.2F, 8.0F, 20);
         });
         return true;
     }
@@ -58,7 +61,8 @@ public final class WaterAbilities {
     private static boolean geyser(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 3.0F, 40);
+        // GEYSER: JATO de agua sob pressao irrompendo do chao (pilar largo que sobe e espalha), sem circulo
+        Scheduler.run(5, () -> Shapes.pillar(level, AbilityUtil.ground(level, c), E.color, 1.3F, 12.0F, 16));
         Scheduler.repeat(5, 4, i -> {
             AbilityUtil.sound(level, c, SoundEvents.GENERIC_SPLASH, 1.0F, 0.8F);
             AbilityUtil.column(level, ParticleTypes.SPLASH, c, 7, 12, 0.6);
@@ -70,7 +74,9 @@ public final class WaterAbilities {
     private static boolean evaporation(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = AbilityUtil.cursor(p, 30);
-        AbilityUtil.circle(level, c, E, 4.5F, 110);
+        // EVAPORATION: nuvem de vapor que fica no chao (zona de dano continuo); circulo menor so como borda
+        AbilityUtil.circle(level, c, E, 2.2F, 110);
+        Shapes.pool(level, AbilityUtil.ground(level, c), 0xDDEEFF, 4.2F, 110);
         Scheduler.repeat(10, 10, i -> {
             AbilityUtil.fx(level, ParticleTypes.CLOUD, c.add(0, 1, 0), 40, 2.0, 0.02);
             for (LivingEntity e : AbilityUtil.around(p, c, 4, 3)) {

@@ -56,7 +56,9 @@ public final class TimeAbilities {
     private static boolean divergence(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         LINES.put(p.getUUID(), new Timeline(p.position(), p.getHealth(), level.getGameTime() + 600));
-        AbilityUtil.circle(level, p.position(), E, 2.6F, 200);
+        // DIVERGENCE: dois aneis girando em sentidos opostos em volta do corpo (marca a linha do tempo), sem circulo
+        Fx.make(level, FxEntity.RING, p.position().add(0, 1.0, 0), new Vec3(0.3, 1, 0), E.color, 1.5F, 0.06F, 200, FxEntity.SPIN | FxEntity.FLICKER);
+        Fx.make(level, FxEntity.RING, p.position().add(0, 1.0, 0), new Vec3(-0.3, 1, 0.4), 0xFFFFFF, 1.9F, 0.05F, 200, FxEntity.SPIN | FxEntity.FLICKER);
         AbilityUtil.fx(level, ParticleTypes.ENCHANT, p.position().add(0, 1, 0), 40, 0.6, 0.5);
         AbilityUtil.actionbar(p, "Timeline criada (30s). Use Revert para voltar.");
         return true;
@@ -67,14 +69,16 @@ public final class TimeAbilities {
         Timeline t = active(p);
         if (t != null) {
             LINES.remove(p.getUUID());
-            AbilityUtil.circle(level, p.position(), E, 3.0F, 30);
+            // REVERT (em si): anel que gira ao contrario (volta no tempo), sem circulo
+            Fx.make(level, FxEntity.RING, p.position().add(0, 1.0, 0), new Vec3(0, 1, 0), E.color, 1.4F, 0.08F, 30, FxEntity.SPIN | FxEntity.FLICKER);
             AbilityUtil.teleport(p, t.pos());
             p.setHealth(Math.min(p.getMaxHealth(), t.health()));
             AbilityUtil.fx(level, ParticleTypes.ENCHANT, p.position().add(0, 1, 0), 50, 0.8, 0.5);
             AbilityUtil.actionbar(p, "Timeline revertida.");
         } else {
             Vec3 c = p.position();
-            AbilityUtil.circle(level, c, E, 5.4F, 30);
+            // REVERT (explosao atrasada): esfera de tempo crescendo antes de estourar, sem circulo
+            Fx.make(level, FxEntity.SPHERE, c.add(0, 1.0, 0), null, E.color, 1.2F, 0F, 30, FxEntity.PULSE | FxEntity.FLICKER);
             AbilityUtil.ring(level, c, 5, ParticleTypes.ENCHANT);
             Scheduler.run(15, () -> {
                 AbilityUtil.sound(level, c, SoundEvents.GENERIC_EXPLODE, 1.2F, 1.0F);
@@ -86,7 +90,8 @@ public final class TimeAbilities {
 
     private static boolean temporalShift(ServerPlayer p) {
         Buffs.set(p, "temporal_shift", 100); // se for atacado: teleporta ate o inimigo e acerta com raio (CombatEvents)
-        AbilityUtil.circle(p.serverLevel(), p.position(), E, 2.6F, 100);
+        // TEMPORAL SHIFT: anel de tempo em volta do corpo, sem circulo
+        Fx.make(p.serverLevel(), FxEntity.RING, p.position().add(0, 1.0, 0), new Vec3(0, 1, 0), E.color, 1.2F, 0.06F, 100, FxEntity.SPIN | FxEntity.FLICKER);
         AbilityUtil.actionbar(p, "Temporal Shift ativo (5s).");
         return true;
     }
@@ -184,7 +189,8 @@ public final class TimeAbilities {
     private static boolean fastForward(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 2));
-        AbilityUtil.circle(level, p.position(), E, 2.6F, 200);
+        // FAST FORWARD: rastros de velocidade: aneis finos atras de voce, correndo em sequencia (sem circulo)
+        for (int k = 0; k < 4; k++) Fx.make(level, FxEntity.RING, p.position().add(0, 1.0, 0), AbilityUtil.flat(p.getLookAngle()), E.color, 0.9F - k * 0.15F, 0.05F, 40, FxEntity.SPIN | FxEntity.FLICKER);
         Scheduler.repeat(20, 10, i -> {
             if (p.isAlive()) AbilityUtil.fx(level, ParticleTypes.ENCHANT, p.position().add(0, 1, 0), 10, 0.4, 0.05);
         });
@@ -195,7 +201,9 @@ public final class TimeAbilities {
     private static boolean destruction(ServerPlayer p) {
         ServerLevel level = p.serverLevel();
         Vec3 c = p.position();
-        AbilityUtil.circle(level, c, E, 12.5F, 60);
+        // TIMELINE DESTRUCTION: vortice de tempo no chao (funil achatado girando) de onde saem os portais, sem circulo gigante
+        Fx.make(level, FxEntity.FUNNEL, AbilityUtil.ground(level, c), new Vec3(0, 1, 0), E.color, 11.0F, 1.2F, 60, FxEntity.SPIN | FxEntity.FLICKER);
+        Fx.shockwave(level, AbilityUtil.ground(level, c), E.color, 12.0F);
         AbilityUtil.sound(level, c, SoundEvents.LIGHTNING_BOLT_THUNDER, 2.0F, 0.5F);
         for (ServerPlayer sp : new ArrayList<>(level.players())) {
             if (sp == p || sp.distanceToSqr(p) > 25 * 25) continue;
@@ -207,6 +215,8 @@ public final class TimeAbilities {
         }
         Scheduler.repeat(6, 8, i -> {
             Vec3 portal = AbilityUtil.randomInDisc(p.getRandom(), c, 11);
+            // portal: anel vertical girando no ponto da explosao
+            Fx.make(level, FxEntity.RING, portal.add(0, 1.6, 0), new Vec3(1, 0.1, 0.3), 0xBFE9FF, 1.4F, 0.08F, 14, FxEntity.SPIN | FxEntity.POP);
             AbilityUtil.fx(level, ParticleTypes.PORTAL, portal.add(0, 2, 0), 40, 0.7, 0.3);
             AbilityUtil.lightning(level, portal);
             AbilityUtil.blast(p, portal, 2.5, 5.0F, 0, 0.3, 0.3);

@@ -56,7 +56,10 @@ public enum Element {
     GOLD("Ouro", Rarity.EXOTIC, 0.25, 0xFFD54A),
     WEB("Teia", Rarity.RARE, 0.5, 0xE8E8F0),
     RUST("Ferrugem", Rarity.UNCOMMON, 2.5, 0xB5651D),
-    ECHO("Eco", Rarity.EXOTIC, 0.25, 0x9EE8FF);
+    ECHO("Eco", Rarity.EXOTIC, 0.25, 0x9EE8FF),
+
+    // ---------------- elemento de controle (arquivo proprio: ThreadAbilities) ----------------
+    THREAD("Fio", Rarity.EXOTIC, 0.25, 0xC2185B);
 
     // A ordem importa: usada para comparar raridade (ordinal)
     public enum Rarity {

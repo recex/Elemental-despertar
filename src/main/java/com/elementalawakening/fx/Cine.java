@@ -574,6 +574,21 @@ public final class Cine {
                 rings(2, 0xD08A40, 0.08F);
                 drift(14, 0xD08A40, 0.06F, 0.09F, 0.9F);
             }
+            case THREAD -> {
+                // FIO (marionete): cruz de controle no alto, fios finos descendo em leque ate o chao e nos no chao
+                Vec3 top = g.add(0, R * 2.2F, 0);
+                s(BEM, top.add(-R * 0.45F, 0, 0), WHITE).r(0.05F).h(R * 0.9F).dir(new Vec3(1, 0, 0)).delay(REL).life(L).style(FLK).spawn(level);
+                s(BEM, top.add(0, -R * 0.3F, 0), WHITE).r(0.05F).h(R * 0.6F).dir(UP).delay(REL).life(L).style(FLK).spawn(level);
+                for (int k = 0; k < 10; k++) {
+                    double a = Math.toRadians(k * 36 + 9);
+                    Vec3 foot = g.add(Math.cos(a) * R * 1.0F, 0.1, Math.sin(a) * R * 1.0F);
+                    Vec3 d = foot.subtract(top);
+                    s(BEM, top, k % 2 == 0 ? c : WHITE).r(0.04F).h((float) d.length()).dir(d).delay(REL + k % 4).life(L - 4).style(FLK).spawn(level);
+                    s(SPH, foot, c).r(0.16F).delay(REL + 4 + k % 4).life(L - 8).style(PUL).spawn(level);
+                }
+                rings(2, c, 0.04F);
+                orbiters(3, RNG, WHITE, R * 0.5F, R * 1.6F, 6.0F, 0.35F, false);
+            }
             case ECHO -> {
                 for (int k = 0; k < 6; k++) {
                     s(RNG, g.add(0, 0.2 + k * R * 0.28, 0), k % 2 == 0 ? c : WHITE).r(R * 0.6F).h(0.05F)
